@@ -168,7 +168,7 @@ def main():
             elif hit in ("asr", "spoken", "asr_final"): fb.append(f'{l["id"]}({hit})')
         n = len(lines) - len(ear)
         say("PASS" if not miss else "FAIL", f"every checkable line is heard in the published file ({n}/{len(lines)}; {len(ear)} ear-check only)" if not miss else f"not heard (check by ear): {miss}")
-        if ear: say("EAR", "EAR-CHECK ONLY (expected text empty or 3 letters or fewer, not counted as heard): " + " ".join(ear))
+        say("EAR" if ear else "INFO", "EAR-CHECK ONLY (expected text empty or 3 letters or fewer, not counted as heard): " + (" ".join(ear) if ear else "none"))
         say("INFO", "FALLBACK PASS: " + (" ".join(fb) if fb else "none"))
         print("    heard:", heard[:400])
 
