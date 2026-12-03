@@ -1,0 +1,150 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "CUST": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "name": "Brian (stock), tired customer",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "TVRAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2 (rookie Rae on the training tape: same voice, bright and fast, not pitched down)",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.75,
+    "speed": 1.08
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "TVRAE",
+   "text": "[bright, bubbly, very excited] Hi! I'm Rae! And I love this job so much!",
+   "plain": "Hi! I'm Rae! And I love this job so much!",
+   "sub": "Hi! I'm Rae!\nAnd I love this job so much!"
+  },
+  {
+   "id": "L2",
+   "who": "PIP",
+   "text": "[gasps, delighted] Rae! Is that you?!",
+   "plain": "Rae! Is that you?!",
+   "sub": "Rae! Is that you?!"
+  },
+  {
+   "id": "L3",
+   "who": "RAE",
+   "text": "[flatly] Nope.",
+   "plain": "Nope.",
+   "sub": "Nope."
+  },
+  {
+   "id": "L4",
+   "who": "TVRAE",
+   "text": "[cheerful, bouncy] Rule one: every customer is my best friend!",
+   "plain": "Rule one: every customer is my best friend!",
+   "sub": "Rule one: every customer\nis my best friend!"
+  },
+  {
+   "id": "L5",
+   "who": "TVRAE",
+   "text": "[beaming, sing-song] Rule two: always smile! The void can smell fear!",
+   "plain": "Rule two: always smile! The void can smell fear!",
+   "sub": "Rule two: always smile!\nThe void can smell fear!"
+  },
+  {
+   "id": "L6",
+   "who": "TVRAE",
+   "text": "[cheerful] Rule three: never open the door in aisle seven.",
+   "plain": "Rule three: never open the door in aisle seven.",
+   "sub": "Rule three: never open\nthe door in aisle seven."
+  },
+  {
+   "id": "L7",
+   "who": "PIP",
+   "text": "[small, nervous] What happened in aisle seven?",
+   "plain": "What happened in aisle seven?",
+   "sub": "What happened\nin aisle seven?"
+  },
+  {
+   "id": "L8",
+   "who": "RAE",
+   "text": "[deadpan] Week two.",
+   "plain": "Week two.",
+   "sub": "Week two."
+  },
+  {
+   "id": "L9",
+   "who": "MAGS",
+   "text": "[bright, excited] Ooh! Next is the musical number!",
+   "plain": "Ooh! Next is the musical number!",
+   "sub": "Ooh! Next is the\nmusical number!"
+  },
+  {
+   "id": "L10",
+   "who": "TVRAE",
+   "text": "[singing, joyful] Void Mart, Void Mart, open all night!",
+   "plain": "Void Mart, Void Mart, open all night!",
+   "sub": "Void Mart, Void Mart,\nopen all night!",
+   "spoken": "Void Mart, Void Mart, open all—"
+  },
+  {
+   "id": "L11",
+   "who": "PIP",
+   "text": "[pouting] I liked her!",
+   "plain": "I liked her!",
+   "sub": "I liked her!"
+  },
+  {
+   "id": "L12",
+   "who": "RAE",
+   "text": "[flatly] Everyone did.",
+   "plain": "Everyone did.",
+   "sub": "Everyone did."
+  },
+  {
+   "id": "L13",
+   "who": "MAGS",
+   "text": "[proud, cheerful] Good thing I made copies!",
+   "plain": "Good thing I made copies!",
+   "sub": "Good thing\nI made copies!"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "slide": {
+   "fx": "sock_slide",
+   "g": -31,
+   "dur": 0.9,
+   "tail": 0.15
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  },
+  "door": {
+   "fx": "door_open",
+   "g": -31,
+   "dur": 1.1,
+   "tail": 0.2
+  },
+  "glitch": {
+   "fx": "glitch",
+   "g": -29,
+   "dur": 0.6,
+   "tail": 0.1
+  },
+  "roll": {
+   "fx": "roll",
+   "g": -31,
+   "dur": 0.5,
+   "tail": 0.1
+  },
+  "sip": {
+   "fx": "sip",
+   "g": -27,
+   "dur": 0.75,
+   "tail": 0.15
+  },
+  "click": {
+   "fx": "click",
+   "g": -26,
+   "align": true
+  },
+  "eject": {
+   "fx": "vcr_eject",
+   "g": -26,
+   "align": true
+  },
+  "throw": {
+   "fx": "swish",
+   "g": -28,
+   "align": true,
+   "shift": 200
+  },
+  "duck": {
+   "fx": "fall",
+   "g": -31,
+   "dur": 0.45,
+   "tail": 0.1,
+   "shift": 300
+  },
+  "hit": {
+   "fx": "tape_clatter",
+   "g": -25,
+   "align": true
+  },
+  "tvon": {
+   "fx": "tv_on",
+   "g": -27,
+   "align": true
+  }
+ }
+}

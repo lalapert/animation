@@ -849,5 +849,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vm15-training-video",
+  "t": 0.5,
+  "series": "vm",
+  "ep": 15,
+  "lines": [
+   "SHE WAS",
+   "HAPPY?!"
+  ],
+  "hl": [
+   "HAPPY?!"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

@@ -486,7 +486,7 @@ function drawRae2(c, x, y, s, o = {}) {
   tShape(c, TOON.orange, vl); tShape(c, TOON.orange, vr); tShade(c, vr, TOON.orangeS, g => g.rect(38, -160, 30, 170));
   tLine(c, [-6, -150, -8 + hm, -114], 2.6); tLine(c, [6, -150, 8 + hm, -112], 2.6);
   tEllipse(c, -8 + hm, -112, 2.6, 4, TOON.white, 2); tEllipse(c, 8 + hm, -110, 2.6, 4, TOON.white, 2);
-  nameTag(c, -35, -88, 27, 12, 'RAE');
+  nameTag(c, -35, -88, 27, 12, o.tag || 'RAE');
   const neck = g => g.rect(-11, -184 - l2v(o, 'neck'), 22, 30 + l2v(o, 'neck'));      // Look 2: the neck runs up behind the face
   tShape(c, R.skin, neck); tShade(c, neck, R.skinS, g => g.rect(-11, -184, 22, 12));
   const h1 = l2Head(c, o, -178);
@@ -498,15 +498,20 @@ function drawRae2(c, x, y, s, o = {}) {
   c.save(); c.translate((o.turn || 0) * 12, 0); c.scale(1 - Math.abs(o.turn || 0) * .1, 1);   // 3/4 turn (bodies.js): the features slide toward where she faces
   // eyes: heavy-lidded
   const lid = { deadpan: .52, smirk: .44, annoyed: .64, shocked: 0, sigh: 1 }[expr] ?? .52;
+  const beam = expr === 'beam';                    // VM15: rookie Rae on the training tape (opt-in): wide open eyes, no bags, arched brows, blush, a big smile
+  if (beam) { c.fillStyle = 'rgba(255,120,150,.4)'; c.beginPath(); c.ellipse(-25, -201, 9, 5, 0, 0, 6.2832); c.ellipse(25, -201, 9, 5, 0, 0, 6.2832); c.fill(); }
   for (const sx of [-1, 1]) {
     const ex = sx * 16, ey = -222;
     if (expr === 'sigh') tCurve(c, ex - 10, ey - 4, ex, ey + 1, ex + 10, ey - 4, 4.4);
     else if (o.blink) closedEye(c, ex, ey - 3, 11);
+    else if (beam) { animeEye(c, ex, ey - 1, sx, { ...IR, skin: R.skin, w: 12.5, h: 15, lid: 0, look: l2Look(o, o.look ?? 0, 12.5) });
+      c.fillStyle = '#fff'; c.beginPath(); c.arc(ex + 3.5, ey - 6, 2.4, 0, 6.2832); c.arc(ex - 3, ey + 2, 1.3, 0, 6.2832); c.fill(); }
     else animeEye(c, ex, ey, sx, { ...IR, skin: R.skin, w: 12, h: 12.5, lid, look: l2Look(o, o.look ?? 1.5, 12) });
     if (expr === 'shocked') { c.fillStyle = '#fff'; c.beginPath(); c.arc(ex, ey - 4, 5.5, 0, 6.2832); c.fill(); c.fillStyle = TOON.ink; c.beginPath(); c.arc(ex, ey - 4, 2.6, 0, 6.2832); c.fill(); }
-    if (expr !== 'shocked') tCurve(c, ex - 8, ey + 11, ex, ey + 13, ex + 8, ey + 10, 1.8, R.skinS);   // tired bags
+    if (expr !== 'shocked' && !beam) tCurve(c, ex - 8, ey + 11, ex, ey + 13, ex + 8, ey + 10, 1.8, R.skinS);   // tired bags
     const bi = ex - sx * 11, bo = ex + sx * 11;
-    if (expr === 'annoyed') tLine(c, [bo, -244, bi, -236], 3.6);
+    if (beam) tCurve(c, bi, -246, ex, -254, bo, -247, 3.6);
+    else if (expr === 'annoyed') tLine(c, [bo, -244, bi, -236], 3.6);
     else if (expr === 'shocked') tCurve(c, bi, -246, ex, -252, bo, -246, 3.6);
     else if (expr === 'sigh') tLine(c, [bi, -243, bo, -238], 3.6);
     else if (expr === 'smirk' && sx > 0) tLine(c, [bi, -242, bo, -248], 3.6);
@@ -514,7 +519,10 @@ function drawRae2(c, x, y, s, o = {}) {
   }
   tLine(c, [2, -206, 0, -201], 2.6);
   if (o.mug > .55) { /* mug covers the mouth */ }
-  else if (o.mouth && o.mouth.a > .06) talkMouth(c, 0, -191, o.mouth.a, o.mouth.shape, .9);
+  else if (o.mouth && o.mouth.a > .06) talkMouth(c, 0, -191, beam ? Math.min(1, o.mouth.a * 1.25 + .1) : o.mouth.a, o.mouth.shape, beam ? 1.15 : .9);
+  else if (beam) { tShape(c, '#4a1028', g => { g.moveTo(-13, -194); g.quadraticCurveTo(0, -191, 13, -194); g.quadraticCurveTo(11, -180, 0, -179); g.quadraticCurveTo(-11, -180, -13, -194); g.closePath(); }, 2.8);
+    tShape(c, '#ffffff', g => { g.moveTo(-11, -193.5); g.quadraticCurveTo(0, -191.2, 11, -193.5); g.lineTo(10, -189.5); g.quadraticCurveTo(0, -188, -10, -189.5); g.closePath(); }, 0.01);
+    tShape(c, '#ff8fa3', g => g.ellipse(0, -182.5, 6, 2.6, 0, 0, 6.2832), 0.01); }
   else if (expr === 'smirk') tCurve(c, -8, -189, 2, -188, 10, -193, 3);
   else if (expr === 'annoyed') tCurve(c, -8, -187, 0, -191, 8, -187, 3);
   else if (expr === 'shocked') tEllipse(c, 0, -188, 4, 5.5, '#4a1028', 2.8);
@@ -542,7 +550,12 @@ function drawRae2(c, x, y, s, o = {}) {
       tShape(c, '#ff3355', g => g.roundRect(34, -37, 7, 8, 2), 2.2);
       tShape(c, '#7a8098', g => { g.moveTo(14, -28); g.lineTo(24, -28); g.lineTo(21, -16); g.lineTo(13, -16); g.closePath(); }, 3.2);
     }
-    if (lifted) { tTube(c, [58, -122, 80, -76 - 20 * me, (80 + mx) / 2 + 14, (-76 + my) / 2 + 8, mx + 4, my + 8], 24, R.hood, R.hoodS); }
+    if (o.reachR) {                                // VM15 (opt-in): the right arm reaches/waves; a two-bone arm (74 + 74 units), elbow out and down
+      const r = o.reachR, dx = r.x - 58, dy = r.y + 122, L = Math.hypot(dx, dy) || 1, h = Math.sqrt(Math.max(0, 74 * 74 - L * L / 4));
+      let nx = -dy / L, ny = dx / L; if (nx * .5 + ny < 0) { nx = -nx; ny = -ny; }
+      const ex = 58 + dx / 2 + nx * h, ey = -122 + dy / 2 + ny * h;
+      tTube(c, [58, -122, (58 + ex) / 2 + nx * 4, (-122 + ey) / 2 + ny * 4, ex, ey, (ex + r.x) / 2, (ey + r.y) / 2, r.x + 4, r.y + 2], 24, R.hood, R.hoodS); tHand(c, r.x, r.y, 9.5, R.skin, R.skinS); }
+    else if (lifted) { tTube(c, [58, -122, 80, -76 - 20 * me, (80 + mx) / 2 + 14, (-76 + my) / 2 + 8, mx + 4, my + 8], 24, R.hood, R.hoodS); }
     else { tTube(c, [58, -122, 76, -72, 74, -24, 50, -16, 20, -18], 24, R.hood, R.hoodS); tHand(c, 22, -19, 9.5, R.skin, R.skinS); }
   }
   if (o.mug != null) {

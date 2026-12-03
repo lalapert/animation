@@ -1,0 +1,68 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm12-restock"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift"
+ ],
+ "swish": [
+  0.6,
+  "a mop swung hard through the air, a wet swish",
+  "copied from vm04-zero-g-mop (the tape flies)"
+ ],
+ "fall": [
+  1.0,
+  "a heavy object falling fast from above, descending cartoon whistle, short",
+  "copied from vm02-exact-change (Pip ducks)"
+ ],
+ "tape_hiss": [
+  6.0,
+  "constant soft analog videotape hiss and faint mechanical motor whir, steady, loopable",
+  "copied from sr01-closing-announcement (the tape playing)"
+ ],
+ "glitch": [
+  1.0,
+  "a very short VHS tape tracking glitch: a warbling distorted electrical crackle and a brief buzz",
+  "copied from sr01-closing-announcement"
+ ],
+ "roll": [
+  1.5,
+  "a VHS tape tracking roll: a warbling wow and flutter distortion with a rushing hiss",
+  "copied from sr03-pay-phone"
+ ],
+ "click": [
+  0.5,
+  "a small plastic button pressed hard, a sharp click",
+  "copied from vl06-lab-inspection (EJECT)"
+ ],
+ "door_open": [
+  1.2,
+  "a heavy basement door unlatched and swung open: a metal latch click and a short low creak, indoors, no voices",
+  "copied from vl06-lab-inspection (the aisle 7 door on the tape)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm01-first-shift"
+ ],
+ "vcr_eject": [
+  1.2,
+  "an old VHS video cassette recorder ejecting a tape: a mechanical clunk, a short motor whir and the cassette door flapping open, close, indoors, no music"
+ ],
+ "tape_clatter": [
+  1.0,
+  "a plastic VHS video cassette hitting a metal store shelf and clattering down onto a hard floor, close, indoors, no music"
+ ],
+ "sock_slide": [
+  1.0,
+  "a person in sneakers sliding fast across a shiny polished floor: a long rubbery squeak, close, indoors, no music"
+ ],
+ "tv_on": [
+  1.2,
+  "an old CRT television switched on: a heavy click, a degauss thump and a faint rising high-pitched whine, close, indoors, no music"
+ ]
+}
