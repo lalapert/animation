@@ -152,8 +152,24 @@ def main():
             fin = {v["id"]: v["asr_final"] for v in json.loads(tlj.split("window.TL = ", 1)[1].split(";\nwindow.CHARS", 1)[0])["VO"] if v.get("asr_final")}
         except Exception: fin = {}
         hw = "".join(clean(heard))
-        miss = [l["id"] for l in lines if all("".join(clean(w))[:24] not in hw for w in [l.get("asr") or l.get("spoken") or l.get("plain") or l["text"]] + ([fin[l["id"]]] if l["id"] in fin else []))]
-        say("PASS" if not miss else "FAIL", f"every line is heard in the published file" if not miss else f"not heard (check by ear): {miss}")
+        # 11/28 review session: an expected text that cleans to "" (a tag-only line, symbols only) or to 3 letters or
+        # fewer ("Oh", "Wee") proves nothing ("" in hw is always true): such a text never counts as heard. A line with no
+        # longer expected text goes to EAR-CHECK ONLY (listed, not failed); the candidates and the 24-letter match are
+        # unchanged otherwise. Lines that pass through asr / spoken / asr_final (not plain) are listed on FALLBACK PASS.
+        miss, ear, fb = [], [], []
+        for l in lines:
+            first = next((k for k in ("asr", "spoken", "plain", "text") if l.get(k)), "text")
+            cands = [(first, l.get(first) or "")] + ([("asr_final", fin[l["id"]])] if l["id"] in fin else [])
+            cands = [(k, "".join(clean(w))[:24]) for k, w in cands]
+            long_ = [(k, w) for k, w in cands if len(w) > 3]
+            if not long_: ear.append(f'{l["id"]}("{l.get(first) or ""}")'); continue
+            hit = next((k for k, w in long_ if w in hw), None)
+            if hit is None: miss.append(l["id"])
+            elif hit in ("asr", "spoken", "asr_final"): fb.append(f'{l["id"]}({hit})')
+        n = len(lines) - len(ear)
+        say("PASS" if not miss else "FAIL", f"every checkable line is heard in the published file ({n}/{len(lines)}; {len(ear)} ear-check only)" if not miss else f"not heard (check by ear): {miss}")
+        if ear: say("EAR", "EAR-CHECK ONLY (expected text empty or 3 letters or fewer, not counted as heard): " + " ".join(ear))
+        say("INFO", "FALLBACK PASS: " + (" ".join(fb) if fb else "none"))
         print("    heard:", heard[:400])
 
     # 6. a contact sheet of the downloaded file, to look at before it airs
