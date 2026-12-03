@@ -873,5 +873,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vl15-drone-army",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 15,
+  "lines": [
+   "MY",
+   "DRONES?!"
+  ],
+  "hl": [
+   "DRONES?!"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "short"
  }
 ]

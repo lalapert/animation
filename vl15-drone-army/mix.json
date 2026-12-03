@@ -1,0 +1,28 @@
+{
+ "seed": 15,
+ "voice_db": 0,
+ "music_db": -9,
+ "duck_db": 12,
+ "tone_db": -50,
+ "hum_db": -61,
+ "plr_db": 11.0,
+ "min_margin_db": 8,
+ "pan": {"VERA": -0.15, "CLEO": 0.2},
+ "spans": {
+  "roof": {"fx": "street_day", "t0": 0, "t1": 25.93, "db": -31, "skip": 0.4, "space": "dry", "mute_tone": true}
+ },
+ "grains": {
+  "cloth": {"len": 0.45, "merge": 0.3, "thr": 0.3}
+ },
+ "foley": {
+  "swarm": {"fx": "swarm", "g": -33, "space": "street", "loop": true, "fin": 0.2, "fout": 0.3, "duck": 7},
+  "cloth": {"grain": "cloth", "g": -22, "space": "close", "vary": 0.8},
+  "zip": {"fx": "zip", "g": -22, "space": "street", "align": true, "duck": 4},
+  "clack": {"fx": "clack", "g": -19, "space": "street", "align": true},
+  "bonk": {"fx": "bonk", "g": -16, "space": "close", "align": true},
+  "chirps": {"fx": "chirps", "g": -22, "space": "street", "align": true},
+  "whoosh": {"fx": "whoosh", "g": -25, "space": "street", "align": true},
+  "sip": {"fx": "sip", "g": -21, "space": "close", "align": true},
+  "blip": {"fx": "blip", "g": -22, "space": "close", "align": true}
+ }
+}

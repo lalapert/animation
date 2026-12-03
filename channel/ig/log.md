@@ -33,3 +33,4 @@
 | 12/3 10:00 | vm14-best-before | 2 Negative Command | Never buy the milk with a 100 trillion year date | The universe ends tonight. Drink the milk or run? Tell me. | no |
 | 12/4 10:00 | vl14-doomsday-weather | 2 Negative Command | Never aim a doomsday weather machine at 8 billion people | Doomsday machine: world domination or a snow day? Tell me. | no |
 | 12/5 10:00 | vm15-training-video | 2 Negative Command | Never break the 3 rules in the old training video | Old Rae or new Rae? Tell me. | no |
+| 12/6 10:00 | vl15-drone-army | 2 Negative Command | Never build a 12-drone army if your assistant is cooler than you | Drone army: Team Vera or Team Cleo? Tell me. | no |

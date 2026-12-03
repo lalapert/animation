@@ -1,0 +1,12 @@
+{
+ "street_day": [22.0, "a quiet city street in the daytime: distant traffic, a car passing now and then, light wind, faraway footsteps, no voices, no music", "copied from vl08-invisible (via vl14)"],
+ "cloth": [3.0, "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice", "copied from vl04-laser-pointer (via vl14)"],
+ "whoosh": [0.6, "a quick soft cartoon whoosh swish", "copied from vl03-help-wanted (via vl14)"],
+ "sip": [1.2, "one long loud slurp of hot coffee from a mug, close", "copied from vm01-first-shift"],
+ "blip": [0.5, "a short friendly electronic computer blip", "copied from vm05-dennis"],
+ "swarm": [6.0, "a dozen small toy quadcopter drones hovering together outdoors: a steady soft high buzzing of many tiny propellers, slightly uneven, loopable, no music, no voices"],
+ "zip": [1.0, "a group of small toy drones zipping fast past the listener: a quick rising and falling buzz of tiny propellers, outdoors, no music"],
+ "bonk": [0.6, "a small plastic toy drone bumping into a forehead: one light hollow plastic tock, close, no voice"],
+ "chirps": [1.2, "twelve tiny cheerful robot beeps in fast succession, one after another, like toys saying yes, no music"],
+ "clack": [0.8, "two small plastic toy drones colliding in the air: a light plastic clack and a short propeller rattle, no music"]
+}

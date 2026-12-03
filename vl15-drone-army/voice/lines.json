@@ -1,0 +1,76 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[commanding, shouting] Drone army! All twelve units... ATTACK!",
+   "plain": "Drone army! All twelve units... ATTACK!",
+   "sub": "Drone army! All twelve units...\nATTACK!"
+  },
+  {
+   "id": "L2",
+   "who": "VERA",
+   "text": "[pained, then furious] Ow! Formation!",
+   "plain": "Ow! Formation!",
+   "sub": "Ow!\nFormation!"
+  },
+  {
+   "id": "L3",
+   "who": "CLEO",
+   "text": "[bored, deadpan] Guys. Line up.",
+   "plain": "Guys. Line up.",
+   "sub": "Guys. Line up."
+  },
+  {
+   "id": "L4",
+   "who": "VERA",
+   "text": "[outraged, shrill] They're MY drones!",
+   "plain": "They're MY drones!",
+   "sub": "They're MY drones!"
+  },
+  {
+   "id": "L5",
+   "who": "CLEO",
+   "text": "[deadpan] Get her a coffee.",
+   "plain": "Get her a coffee.",
+   "sub": "Get her a coffee."
+  },
+  {
+   "id": "L6",
+   "who": "VERA",
+   "text": "[grudging, quietly] Fine. They can stay.",
+   "plain": "Fine. They can stay.",
+   "sub": "Fine.\nThey can stay."
+  },
+  {
+   "id": "L7",
+   "who": "CLEO",
+   "text": "[deadpan] That one likes you.",
+   "plain": "That one likes you.",
+   "sub": "That one likes you."
+  }
+ ]
+}
