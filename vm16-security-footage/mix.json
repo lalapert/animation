@@ -1,0 +1,66 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -31,
+   "align": true
+  },
+  "cart": {
+   "fx": "cart",
+   "g": -32,
+   "dur": 1.4,
+   "tail": 0.2
+  },
+  "mop": {
+   "fx": "mop",
+   "g": -34,
+   "dur": 1.2,
+   "tail": 0.2
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  },
+  "pour": {
+   "fx": "pour",
+   "g": -29,
+   "dur": 1.1,
+   "tail": 0.2
+  },
+  "sip": {
+   "fx": "sip",
+   "g": -27,
+   "dur": 0.75,
+   "tail": 0.15
+  },
+  "hop": {
+   "fx": "hop",
+   "g": -30,
+   "align": true
+  },
+  "flip": {
+   "fx": "flip",
+   "g": -26,
+   "align": true
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm12-restock (via vm15)"
+ ],
+ "crt_hum": [
+  8.0,
+  "a small security guard office at night with a wall of old CRT monitors: steady high-pitched television whine and low electrical hum, loopable",
+  "copied from sr06-first-night (the security monitor)"
+ ],
+ "cart": [
+  1.6,
+  "a heavy shopping cart full of boxes rolling away with a squeaky wheel",
+  "copied from vm05-dennis (the mop bucket rolls by on its own)"
+ ],
+ "mop": [
+  4.0,
+  "a wet string mop pushed slowly back and forth across a hard shop floor, steady soft wet swishes, close, quiet, no music",
+  "copied from vm05-dennis"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm01-first-shift (via vm15)"
+ ],
+ "pour": [
+  2.0,
+  "hot tea poured from a small teapot into a ceramic cup, close, quiet room, no music",
+  "copied from a-year-on-the-sill (the coffee refill)"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift (via vm15)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm01-first-shift (Pip spins round)"
+ ],
+ "hop": [
+  0.5,
+  "a small light cartoon hop landing, a soft springy bounce, short and cute",
+  "copied from vm06-employee-of-the-month"
+ ],
+ "flip": [
+  0.6,
+  "a mechanical flip-number sign flipping over once, a plastic clack",
+  "copied from vm05-dennis (STAFF ON SHIFT 2 -> 3)"
+ ],
+ "click": [
+  0.5,
+  "a small plastic button pressed hard, a sharp click",
+  "copied from vl06-lab-inspection (via vm15)"
+ ],
+ "tv_on": [
+  1.2,
+  "an old CRT television switched on: a heavy click, a degauss thump and a faint rising high-pitched whine, close, indoors, no music"
+ ]
+}

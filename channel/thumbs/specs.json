@@ -875,6 +875,30 @@
   "length_test": "current"
  },
  {
+  "folder": "vm16-security-footage",
+  "t": 0.5,
+  "series": "vm",
+  "ep": 16,
+  "lines": [
+   "WHO HIRED",
+   "THAT?!"
+  ],
+  "hl": [
+   "THAT?!"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "short"
+ },
+ {
   "folder": "vl15-drone-army",
   "t": 0.5,
   "series": "vl",

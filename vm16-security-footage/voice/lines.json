@@ -1,0 +1,94 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "PIP",
+   "text": "[gasps, pointing] Rae! Why are there three employees on the security camera?",
+   "plain": "Rae! Why are there three employees on the security camera?",
+   "sub": "Rae! Why are there three employees\non the security camera?"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flatly] There are two of us.",
+   "plain": "There are two of us.",
+   "sub": "There are two of us."
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[scared whisper] Rae... it's right behind you.",
+   "plain": "Rae... it's right behind you.",
+   "sub": "Rae... it's right\nbehind you."
+  },
+  {
+   "id": "L4",
+   "who": "RAE",
+   "text": "[deadpan] I know. It refills my coffee.",
+   "plain": "I know. It refills my coffee.",
+   "sub": "I know.\nIt refills my coffee."
+  },
+  {
+   "id": "L5",
+   "who": "MAGS",
+   "text": "[thrilled, greedy] No pay, no breaks? Employee of the month!",
+   "plain": "No pay, no breaks? Employee of the month!",
+   "sub": "No pay, no breaks?\nEmployee of the month!"
+  },
+  {
+   "id": "L6",
+   "who": "MAGS",
+   "text": "[suddenly flat, alarmed] Wait. No. That's me.",
+   "plain": "Wait. No. That's me.",
+   "sub": "Wait. No.\nThat's me."
+  },
+  {
+   "id": "L7",
+   "who": "PIP",
+   "text": "[warm, delighted] Welcome to the team!",
+   "plain": "Welcome to the team!",
+   "sub": "Welcome to the team!"
+  },
+  {
+   "id": "L8",
+   "who": "RAE",
+   "text": "[flatly] Don't encourage it.",
+   "plain": "Don't encourage it.",
+   "sub": "Don't encourage it."
+  }
+ ]
+}
