@@ -1,0 +1,58 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "LEON": {
+   "voice_id": "Uy5Zv42tAoMnz16B9JZo",
+   "name": "HA Leon Marsh",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "LEON",
+   "text": "[tired, quiet] Night log. December tenth. One-forty A.M.",
+   "plain": "Night log. December tenth. One-forty A.M.",
+   "sub": "NIGHT LOG. DECEMBER TENTH. 1:40 A.M.",
+   "asr": "Night log December tenth one forty AM"
+  },
+  {
+   "id": "L2",
+   "who": "LEON",
+   "text": "[low, uneasy] That's our mall. In there.",
+   "plain": "That's our mall. In there.",
+   "sub": "THAT'S OUR MALL. IN THERE.",
+   "asr": "That's our mall In there"
+  },
+  {
+   "id": "L3",
+   "who": "LEON",
+   "text": "[whispering] Someone's walking in it.",
+   "plain": "Someone's walking in it.",
+   "sub": "SOMEONE'S WALKING IN IT.",
+   "asr": "Someone's walking in it"
+  },
+  {
+   "id": "L4",
+   "who": "LEON",
+   "text": "[whispering, shaken] That's my light.",
+   "plain": "That's my light.",
+   "sub": "THAT'S MY LIGHT.",
+   "asr": "That's my light"
+  },
+  {
+   "id": "L5",
+   "who": "LEON",
+   "text": "[barely a whisper] Don't turn around.",
+   "plain": "Don't turn around.",
+   "sub": "DON'T TURN AROUND.",
+   "asr": "Don't turn around"
+  }
+ ],
+ "context": false
+}

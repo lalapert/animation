@@ -897,5 +897,20 @@
   ],
   "drawn": true,
   "length_test": "short"
+ },
+ {
+  "folder": "sr15-snow-globe",
+  "t": 23.4,
+  "series": "sr",
+  "tape": "TAPE 15",
+  "lines": [
+   "WHO IS",
+   "BEHIND HIM?"
+  ],
+  "focus": [
+   560,
+   900
+  ],
+  "zoom": 1.35
  }
 ]

@@ -1,0 +1,8 @@
+STILL RECORDING, tape 15: "Snow Globe" (2026). Halloway Archive. Original story, pictures, sound and music. A work of fiction.
+
+Pictures: drawn in code (canvas 2D) with the tape kit (channel/brand/tapekit.js): a 2.5D renderer, the mall concourse, CCTV grading, the handheld camcorder look and VHS damage. The gift shop, the shelf of snow globes, the miniature concourse inside the hero globe (the kit's concourse rendered small), the snow, the crack in the glass, the palm on the glass from the inside and the figure behind the tiny Leon (the kit's 'broken' figure) are drawn for this tape (film.js).
+Fonts: VT323 (The VT323 Project Authors), SIL Open Font License 1.1. Special Elite (Astigmatic), Apache License 2.0.
+Voice: ElevenLabs text-to-speech, model eleven_v4. Leon Marsh: "HA Leon Marsh" (ElevenLabs Voice Design, made for this series).
+Sound effects and the music box: generated with ElevenLabs Sound Effects (prompts in sfx/prompts.json).
+Music: none besides the globe's music box. A low drone made from the mall's own ventilation (tools/score.py).
+Sound: every sound is in the gift shop, heard through Leon's camcorder or CAM 05's microphone (tools/mix.py).
