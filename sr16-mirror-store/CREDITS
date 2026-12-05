@@ -1,0 +1,8 @@
+STILL RECORDING, tape 16: "Mirror Store" (2026). Halloway Archive. Original story, pictures, sound and music. A work of fiction.
+
+Pictures: drawn in code (canvas 2D) with the tape kit (channel/brand/tapekit.js): a 2.5D renderer, CCTV grading, the handheld camcorder look and VHS damage. The mirror store, its wall of mirrors, the reflected store seen through them from CAM 11, Leon's reflection half a second behind him (and then ahead of him), the price tag and the torn person-shaped hole in the tape (the kit's 'dropout' figure, with its torn edge) are drawn for this tape (film.js).
+Fonts: VT323 (The VT323 Project Authors), SIL Open Font License 1.1. Special Elite (Astigmatic), Apache License 2.0.
+Voice: ElevenLabs text-to-speech, model eleven_v4. Leon Marsh: "HA Leon Marsh" (ElevenLabs Voice Design, made for this series).
+Sound effects: generated with ElevenLabs Sound Effects (prompts in sfx/prompts.json).
+Music: none. A low drone made from the store's own ventilation (tools/score.py).
+Sound: every sound is in the mirror store, heard through Leon's camcorder or CAM 11's microphone (tools/mix.py).

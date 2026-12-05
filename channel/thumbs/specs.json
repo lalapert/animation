@@ -938,6 +938,21 @@
   "zoom": 1.35
  },
  {
+  "folder": "sr16-mirror-store",
+  "t": 20.6,
+  "series": "sr",
+  "tape": "TAPE 16",
+  "lines": [
+   "WHO MOVED",
+   "FIRST?"
+  ],
+  "focus": [
+   540,
+   900
+  ],
+  "zoom": 1.35
+ },
+ {
   "folder": "vl16-3-am-run",
   "t": 0.5,
   "series": "vl",
