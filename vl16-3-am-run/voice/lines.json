@@ -1,0 +1,146 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[dazed, then triumphant] It worked! Behold, my volcano lair!",
+   "plain": "It worked! Behold, my volcano lair!",
+   "sub": "It worked!\nBehold, my volcano lair!"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flat, bored] Paper or plastic?",
+   "plain": "Paper or plastic?",
+   "sub": "Paper or plastic?"
+  },
+  {
+   "id": "L3",
+   "who": "VERA",
+   "text": "[offended, grand] I'm not a customer! I'm a supervillain!",
+   "plain": "I'm not a customer! I'm a supervillain!",
+   "sub": "I'm not a customer!\nI'm a supervillain!"
+  },
+  {
+   "id": "L4",
+   "who": "MAGS",
+   "text": "[cheerful, chirpy] A supervillain? Join our rewards club!",
+   "plain": "A supervillain? Join our rewards club!",
+   "sub": "A supervillain?\nJoin our rewards club!"
+  },
+  {
+   "id": "L5",
+   "who": "VERA",
+   "text": "[suddenly interested, quietly] Do members get a discount?",
+   "plain": "Do members get a discount?",
+   "sub": "Do members get a discount?"
+  },
+  {
+   "id": "L6",
+   "who": "MAGS",
+   "text": "[cheerful] Ten percent! Evil excluded!",
+   "plain": "Ten percent! Evil excluded!",
+   "sub": "Ten percent!\nEvil excluded!"
+  },
+  {
+   "id": "L7",
+   "who": "CLEO",
+   "text": "[deadpan] The booth's broken.",
+   "plain": "The booth's broken.",
+   "sub": "The booth's broken."
+  },
+  {
+   "id": "L8",
+   "who": "RAE",
+   "text": "[flat] Coffee's free after three.",
+   "plain": "Coffee's free after three.",
+   "sub": "Coffee's free after three."
+  },
+  {
+   "id": "L9",
+   "who": "CLEO",
+   "text": "[deadpan, content] I live here now.",
+   "plain": "I live here now.",
+   "sub": "I live here now."
+  },
+  {
+   "id": "L10",
+   "who": "RAE",
+   "text": "[flat] Your shift starts at ten.",
+   "plain": "Your shift starts at ten.",
+   "sub": "Your shift starts at ten."
+  },
+  {
+   "id": "L11",
+   "who": "VERA",
+   "text": "[indignant, shouting] Cleo! We have a world to conquer!",
+   "plain": "Cleo! We have a world to conquer!",
+   "sub": "Cleo! We have a world\nto conquer!"
+  },
+  {
+   "id": "L12",
+   "who": "VERA",
+   "text": "[huffy] Fine! I'll conquer it alone!",
+   "plain": "Fine! I'll conquer it alone!",
+   "sub": "Fine! I'll conquer it alone!"
+  },
+  {
+   "id": "L13",
+   "who": "RAE",
+   "text": "[flat, bored] Paper or plastic?",
+   "plain": "Paper or plastic?",
+   "sub": "Paper or plastic?"
+  },
+  {
+   "id": "L14",
+   "who": "VERA",
+   "text": "[muffled, defeated] ...Plastic.",
+   "plain": "...Plastic.",
+   "sub": "...Plastic."
+  }
+ ]
+}

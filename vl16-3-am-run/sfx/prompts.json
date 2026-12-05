@@ -1,0 +1,79 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm12-restock (via vm15) (via vm16-security-footage)"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift (via vm15) (via vm16-security-footage)"
+ ],
+ "pour": [
+  2.0,
+  "hot tea poured from a small teapot into a ceramic cup, close, quiet room, no music",
+  "copied from a-year-on-the-sill (the coffee refill) (via vm16-security-footage)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm01-first-shift (Pip spins round) (via vm16-security-footage)"
+ ],
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl04-laser-pointer (via vl14) (via vl15-drone-army)"
+ ],
+ "blip": [
+  0.5,
+  "a short friendly electronic computer blip",
+  "copied from vm05-dennis (via vl15-drone-army)"
+ ],
+ "hangup": [
+  0.5,
+  "a telephone line clicking dead, heard through a handset earpiece",
+  "copied from sr03-pay-phone"
+ ],
+ "dial_tone": [
+  4.0,
+  "a continuous old telephone dial tone heard faintly from a handset earpiece, tinny, steady",
+  "copied from sr03-pay-phone"
+ ],
+ "steps": [
+  4.0,
+  "one person walking slowly in soft sneakers on a hard vinyl floor in a small quiet shop at night, six separate unhurried footsteps, close, no music, no voices",
+  "copied from vm08-lost-and-found (via vm13-rewards-program)"
+ ],
+ "mags_blip": [
+  0.8,
+  "friendly electronic notification blip from a ceiling speaker, two soft rising tones",
+  "copied from vm01-first-shift (WELCOME, MEMBER!) (via vm13-rewards-program)"
+ ],
+ "mags_servo": [
+  1.0,
+  "a small ceiling-mounted robot camera turning on its mount: one short soft electric servo motor whir, close, quiet shop, no music",
+  "copied from vm08-lost-and-found"
+ ],
+ "reappear": [
+  1.2,
+  "a magic potion wearing off: a short fizzing crackle of sparkles ending in one soft pop, no music",
+  "copied from vl08-invisible"
+ ],
+ "clank": [
+  0.6,
+  "a small tin toy robot stopping: a light metallic clank",
+  "copied from sr04-toy-garden (via vl12-robo-cleo)"
+ ],
+ "teleport": [
+  1.6,
+  "an old phone booth teleporter firing: a crackling electric zap that rises fast, a bright buzzing surge, then one sharp pop, no music, no voice"
+ ],
+ "door_fall": [
+  1.4,
+  "a tall metal and glass phone booth door falling off its hinges and slapping flat onto a tiled shop floor: one loud flat clatter, a short rattle, no music"
+ ],
+ "flop": [
+  0.8,
+  "a person flopping face down onto a wooden shop counter: one soft heavy body thump with a small rattle of things on the counter, close, no voice"
+ ]
+}

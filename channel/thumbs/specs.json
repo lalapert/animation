@@ -936,5 +936,29 @@
    900
   ],
   "zoom": 1.35
+ },
+ {
+  "folder": "vl16-3-am-run",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 16,
+  "lines": [
+   "VOLCANO",
+   "LAIR?!"
+  ],
+  "hl": [
+   "LAIR?!"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

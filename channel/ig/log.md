@@ -35,3 +35,4 @@
 | 12/5 10:00 | vm15-training-video | 2 Negative Command | Never break the 3 rules in the old training video | Old Rae or new Rae? Tell me. | no |
 | 12/6 10:00 | vl15-drone-army | 2 Negative Command | Never build a 12-drone army if your assistant is cooler than you | Drone army: Team Vera or Team Cleo? Tell me. | no |
 | 12/7 10:00 | vm16-security-footage | 2 Negative Command | Never check the security camera if you only have 2 employees | A third employee on the security camera: welcome it or run? Tell me. | no |
+| 12/8 10:00 | vl16-3-am-run | 2 Negative Command | Never use a teleporter at 3 AM | Supervillain at 3 AM: paper or plastic? Tell me. | no |
