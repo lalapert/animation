@@ -975,5 +975,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vm17-inventory-night",
+  "t": 0.5,
+  "series": "vm",
+  "ep": 17,
+  "lines": [
+   "IT KEEPS",
+   "GOING"
+  ],
+  "hl": [
+   "GOING"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

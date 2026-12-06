@@ -1,0 +1,122 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "PIP",
+   "text": "[dazed, counting fast, a little loopy] Four million and twelve... This shelf has no end!",
+   "plain": "Four million and twelve... This shelf has no end!",
+   "sub": "Four million and twelve...\nThis shelf has no end!"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flatly] Pip. It's one shelf.",
+   "plain": "Pip. It's one shelf.",
+   "sub": "Pip. It's one shelf."
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[proud, delighted] One very deep shelf!",
+   "plain": "One very deep shelf!",
+   "sub": "One very deep shelf!"
+  },
+  {
+   "id": "L4",
+   "who": "RAE",
+   "text": "[bored] Watch.",
+   "plain": "Watch.",
+   "sub": "Watch."
+  },
+  {
+   "id": "L5",
+   "who": "PIP",
+   "text": "[awed whisper] It's still falling.",
+   "plain": "It's still falling.",
+   "sub": "It's still falling."
+  },
+  {
+   "id": "L6",
+   "who": "MAGS",
+   "text": "[gasps, thrilled] Infinite stock! We'll never sell out!",
+   "plain": "Infinite stock! We'll never sell out!",
+   "sub": "Infinite stock!\nWe'll never sell out!"
+  },
+  {
+   "id": "L7",
+   "who": "RAE",
+   "text": "[deadpan] We'll never finish counting.",
+   "plain": "We'll never finish counting.",
+   "sub": "We'll never finish counting."
+  },
+  {
+   "id": "L8",
+   "who": "MAGS",
+   "text": "[bright, bossy] Then count faster!",
+   "plain": "Then count faster!",
+   "sub": "Then count faster!"
+  },
+  {
+   "id": "L9",
+   "who": "PIP",
+   "text": "[determined, heroic] Don't worry! I'll count from the inside!",
+   "plain": "Don't worry! I'll count from the inside!",
+   "sub": "Don't worry!\nI'll count from the inside!"
+  },
+  {
+   "id": "L10",
+   "who": "PIP",
+   "text": "[delighted gasp, echoing] Rae! There's more of me in here!",
+   "plain": "Rae! There's more of me in here!",
+   "sub": "Rae! There's more of me\nin here!"
+  },
+  {
+   "id": "L11",
+   "who": "RAE",
+   "text": "[flatly] Great. Count them too.",
+   "plain": "Great. Count them too.",
+   "sub": "Great. Count them too."
+  },
+  {
+   "id": "L12",
+   "who": "RAE",
+   "text": "[flatly, unimpressed] Four million and fourteen.",
+   "plain": "Four million and fourteen.",
+   "sub": "Four million and fourteen."
+  }
+ ]
+}

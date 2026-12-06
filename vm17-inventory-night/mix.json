@@ -1,0 +1,69 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "beep": {
+   "fx": "beep",
+   "g": -31,
+   "align": true
+  },
+  "flip": {
+   "fx": "flip",
+   "g": -28,
+   "align": true
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -29,
+   "align": true
+  },
+  "fall": {
+   "fx": "fall",
+   "g": -27,
+   "align": true
+  },
+  "can": {
+   "fx": "can",
+   "g": -27,
+   "align": true
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  },
+  "step": {
+   "fx": "step",
+   "g": -33,
+   "align": true
+  },
+  "fall_lo": {
+   "fx": "fall",
+   "g": -31,
+   "shift": -400,
+   "align": true
+  },
+  "fall_lo2": {
+   "fx": "fall",
+   "g": -36,
+   "shift": -800,
+   "align": true
+  }
+ }
+}

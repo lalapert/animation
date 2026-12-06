@@ -1,0 +1,42 @@
+{
+ "beep": [
+  0.5,
+  "a microwave oven button beep, one short electronic beep",
+  "copied from vl06-lab-inspection (the inventory scanner)"
+ ],
+ "can": [
+  0.5,
+  "a tin can set down on a metal store shelf, one small bright clink",
+  "copied from vm12-restock (the can thrown and caught)"
+ ],
+ "step": [
+  0.5,
+  "one soft footstep of a shoe on a concrete basement floor",
+  "copied from vm06-employee-of-the-month (Pip's footsteps)"
+ ],
+ "fall": [
+  1.0,
+  "a heavy object falling fast from above, descending cartoon whistle, short",
+  "copied from vm15-training-video (the can falling forever)"
+ ],
+ "flip": [
+  0.6,
+  "a mechanical flip-number sign flipping over once, a plastic clack",
+  "copied from vm16-security-footage (the COUNTED board)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage (the throw)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm16-security-footage (MAGS lights up)"
+ ],
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm16-security-footage (room tone)"
+ ]
+}
