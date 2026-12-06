@@ -37,3 +37,4 @@
 | 12/7 10:00 | vm16-security-footage | 2 Negative Command | Never check the security camera if you only have 2 employees | A third employee on the security camera: welcome it or run? Tell me. | no |
 | 12/8 10:00 | vl16-3-am-run | 2 Negative Command | Never use a teleporter at 3 AM | Supervillain at 3 AM: paper or plastic? Tell me. | no |
 | 12/9 10:00 | vm17-inventory-night | 2 Negative Command | Never count the 1 shelf with no end on inventory night | Keep counting or run? Tell me. | no |
+| 12/10 10:00 | vl17-giant-robot | 24 The Reveal | Why my 50-foot doom robot won't crush a single flower | Giant robot: doom or flowers? Tell me. | no |

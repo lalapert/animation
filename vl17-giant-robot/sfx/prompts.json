@@ -1,0 +1,58 @@
+{
+ "street_day": [
+  22.0,
+  "a quiet city street in the daytime: distant traffic, a car passing now and then, light wind, faraway footsteps, no voices, no music",
+  "copied from vl15-drone-army"
+ ],
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl15-drone-army"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vl15-drone-army"
+ ],
+ "blip": [
+  0.5,
+  "a short friendly electronic computer blip",
+  "copied from vl15-drone-army"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm17-inventory-night"
+ ],
+ "servo": [
+  0.8,
+  "a mechanical arm gauntlet powering on: a short servo whir and two clicks",
+  "copied from vl04-laser-pointer"
+ ],
+ "pour": [
+  2.0,
+  "hot tea poured from a small teapot into a ceramic cup, close, quiet room, no music",
+  "copied from vl16-3-am-run"
+ ],
+ "hum": [
+  3.0,
+  "a sci-fi ray cannon idling: a low warm electrical hum with a soft sparkle",
+  "copied from vl01-day-one"
+ ],
+ "stomp": [
+  1.0,
+  "one single heavy footstep of a giant metal robot landing on a suburban street: a deep booming metallic thud with a short low rumble, outdoors, no music, no voices"
+ ],
+ "bloom": [
+  0.6,
+  "a flower bud popping open in a cartoon: one soft bright cute pop with a tiny springy sparkle, no music"
+ ],
+ "splash": [
+  1.2,
+  "a big watering can of water poured all at once onto a person's head outdoors: a heavy splashing gush hitting hair and a coat, then drips, no voice, no music"
+ ],
+ "pot_thud": [
+  0.8,
+  "a huge heavy terracotta flower pot full of soil set down hard on grass outdoors: one deep dull earthy thud, no music"
+ ]
+}

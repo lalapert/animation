@@ -1,0 +1,30 @@
+{
+ "seed": 17,
+ "voice_db": 0,
+ "music_db": -9,
+ "duck_db": 12,
+ "tone_db": -50,
+ "hum_db": -61,
+ "plr_db": 11.0,
+ "min_margin_db": 8,
+ "pan": {"VERA": -0.15, "CLEO": 0.2},
+ "spans": {
+  "yard": {"fx": "street_day", "t0": 0, "t1": 26.3, "db": -31, "skip": 0.4, "space": "dry", "mute_tone": true}
+ },
+ "grains": {
+  "cloth": {"len": 0.45, "merge": 0.3, "thr": 0.3}
+ },
+ "foley": {
+  "hum": {"fx": "hum", "g": -38, "space": "street", "loop": true, "fin": 0.2, "fout": 0.3, "duck": 6, "lp": 900},
+  "cloth": {"grain": "cloth", "g": -22, "space": "close", "vary": 0.8},
+  "stomp": {"fx": "stomp", "g": -17, "space": "street", "align": true},
+  "servo": {"fx": "servo", "g": -22, "space": "street", "align": true},
+  "pour": {"fx": "pour", "g": -24, "space": "street", "align": true},
+  "bloom": {"fx": "bloom", "g": -20, "space": "street", "align": true},
+  "sparkle": {"fx": "sparkle", "g": -26, "space": "street", "align": true},
+  "splash": {"fx": "splash", "g": -15, "space": "close", "align": true},
+  "pot_thud": {"fx": "pot_thud", "g": -15, "space": "street", "align": true},
+  "whoosh": {"fx": "whoosh", "g": -25, "space": "street", "align": true},
+  "blip": {"fx": "blip", "g": -22, "space": "close", "align": true}
+ }
+}
