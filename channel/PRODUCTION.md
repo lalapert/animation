@@ -8,6 +8,8 @@ Read this whole file before you start. Report progress and the result in Korean.
 
 Each run makes **one** episode, the unmade one that airs soonest (§1), and schedules it on its date. Goal (owner, 11/7 night: keep stacking the bank): **every series keeps 5 finished episodes waiting beyond its next post** (except at the end of a season). Below that, never skip a run.
 
+> **12/8 update:** from the next Void Mart / Volt Labs episode made, add the camera, depth and lighting upgrade in `channel/CAMERA_LIGHTING.md` (season 1 drawing style unchanged; horror not included).
+
 ## Quality bar (owner, 11/13: "too many weaknesses, it looks sloppy; reduce the weaknesses, add strengths, use fitting and natural sound effects and music")
 
 1. **Fix, do not report.** Every weakness found while making an episode (an audience-table row below 4, anything odd on the contact sheet, a line hard to hear, a sound that does not fit) is fixed before it is scheduled; take as many rounds as it needs within the run. The report says what was fixed. At most one remaining risk may be reported, with the reason it cannot be fixed in this run; anything else unfixed means the episode is not scheduled yet.
