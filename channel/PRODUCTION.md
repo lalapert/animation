@@ -171,6 +171,13 @@ Read the style text only (`curl -sS https://raw.githubusercontent.com/lemomo-ai/
     - A prop that carries a gag must be a different color family from the character or background directly behind it, and at least 20% of frame height at the moment the gag lands. A scripted "insert" is a shot where that prop is the subject.
     - Frame 0's lower ~30% (where platform text sits): no key drawing there, but 2-3 blurred foreground props (balloons, gifts, etc.) from 0 s so it is not a single flat band.
 
+14. **Face-first opening and relatable topic (review-session decision, not the owner's, 2026-12-10 17:13 KST, a hypothesis test), from the 12/11 03:41 run:**
+    - Both series: frame 0 shows the lead's face large and frontal, with an expression contrast in the same frame (then vs now, hope vs reality). No back of the head, no small full-body figure, no opening whose lower half is dark. First line starts within 0.3 s (tighter than item 12).
+    - Void Mart, next 2 episodes only: the topic is a work experience everyone has had (first day, break time, a customer right before closing, a training video; the session picks). Genre setup stays in the background. Cover: one character's expression contrast plus a short question about that character.
+    - Volt Labs: only the first bullet; the topic rule waits for the Void Mart results.
+    - Report those 2 Void Mart episodes' 48 h numbers (YouTube views, average view %, IG 3-s skip rate) next to VM16 and VM17. If Metricool's YouTube value is frozen, write "no value"; never fill in an estimate.
+    - Air days/times, the length rule, and the already scheduled VM18 (12/11) and VL18 (12/12) are unchanged.
+
 ## 4. When something fails
 
 - No Metricool tools in the session: still make, check, commit and push; log `ready, not scheduled (no Metricool connector)` with the media URL; say so first in the final message.
