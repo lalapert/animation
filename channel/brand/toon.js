@@ -483,10 +483,13 @@ function drawRae2(c, x, y, s, o = {}) {
   tShape(c, R.hood, torso); tShade(c, torso, R.hoodS, g => g.rect(30, -170, 50, 180));
   const vl = g => { g.moveTo(-54, 2); g.lineTo(-57, -102); g.bezierCurveTo(-56, -132, -42, -142, -28, -148); g.lineTo(-12, -104); g.lineTo(-14, 2); g.closePath(); };
   const vr = g => { g.moveTo(54, 2); g.lineTo(57, -102); g.bezierCurveTo(56, -132, 42, -142, 28, -148); g.lineTo(12, -104); g.lineTo(14, 2); g.closePath(); };
+  if (o.outfit) o.outfit(c, torso, o);   // opt-in (VM19): the episode draws an outfit over the torso instead of the vest and the name tag
+  else {
   tShape(c, TOON.orange, vl); tShape(c, TOON.orange, vr); tShade(c, vr, TOON.orangeS, g => g.rect(38, -160, 30, 170));
   tLine(c, [-6, -150, -8 + hm, -114], 2.6); tLine(c, [6, -150, 8 + hm, -112], 2.6);
   tEllipse(c, -8 + hm, -112, 2.6, 4, TOON.white, 2); tEllipse(c, 8 + hm, -110, 2.6, 4, TOON.white, 2);
   nameTag(c, -35, -88, 27, 12, o.tag || 'RAE');
+  }
   const neck = g => g.rect(-11, -184 - l2v(o, 'neck'), 22, 30 + l2v(o, 'neck'));      // Look 2: the neck runs up behind the face
   tShape(c, R.skin, neck); tShade(c, neck, R.skinS, g => g.rect(-11, -184, 22, 12));
   const h1 = l2Head(c, o, -178);
@@ -578,9 +581,12 @@ function drawPip2(c, x, y, s, o = {}) {
   tShape(c, P.shirt, torso); tShade(c, torso, P.shirtS, g => g.rect(24, -120, 40, 130));
   const vl = g => { g.moveTo(-62, 2); g.lineTo(-66, -76); g.bezierCurveTo(-66, -100, -50, -110, -30, -114); g.lineTo(-9, -78); g.lineTo(-11, 2); g.closePath(); };
   const vr = g => { g.moveTo(62, 2); g.lineTo(66, -76); g.bezierCurveTo(66, -100, 50, -110, 30, -114); g.lineTo(9, -78); g.lineTo(11, 2); g.closePath(); };
+  if (o.outfit) o.outfit(c, torso, o);   // opt-in (VM19): the episode draws an outfit over the torso instead of the vest and the name tag
+  else {
   tShape(c, TOON.orange, vl); tShape(c, TOON.orange, vr); tShade(c, vr, TOON.orangeS, g => g.rect(44, -120, 30, 130));
   nameTag(c, -34, -62, 26, 12, 'PIP', true);
   drawStar(c, -44, -42, 5, '#7ef0ff', 2);
+  }
   tShape(c, P.shirt, g => { g.moveTo(-20, -112); g.quadraticCurveTo(0, -96, 20, -112); g.quadraticCurveTo(0, -104, -20, -112); g.closePath(); }, 3);
   const neck = g => g.rect(-10, -136 - l2v(o, 'neck'), 20, 26 + l2v(o, 'neck'));      // Look 2: the neck runs up behind the face
   tShape(c, P.skin, neck); tShade(c, neck, P.skinS, g => g.rect(-10, -136, 20, 10));

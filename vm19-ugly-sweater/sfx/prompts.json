@@ -1,0 +1,37 @@
+{
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17, vm18 (the star flies, the ornament wipes)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm16-security-footage via vm17, vm18 (the sweater stars twinkle)"
+ ],
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm16-security-footage via vm17 (room tone)"
+ ],
+ "plop": [
+  0.9,
+  "a small object plopping into a full mug of coffee, one wet plop with a short fizzing sizzle after it",
+  "new for vm19 (the shooting star lands in Rae's coffee)"
+ ],
+ "bells": [
+  1.5,
+  "a short cheerful shake of small sleigh bells, jingling, one shake",
+  "new for vm19 (MAGS lowers in for the contest)"
+ ],
+ "flump": [
+  0.6,
+  "a soft knitted hat dropping onto a hard plastic dome, a muffled soft flump",
+  "new for vm19 (the BOSS cozy lands on MAGS)"
+ ],
+ "slide": [
+  1.2,
+  "a sad descending cartoon twinkle glissando, little sparkling notes sliding down in pitch",
+  "new for vm19 (the sweater stars slide into a frown)"
+ ]
+}

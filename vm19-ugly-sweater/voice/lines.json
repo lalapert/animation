@@ -1,0 +1,122 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "PIP",
+   "text": "[excited, bouncy] Ugly sweater contest! Mine has two hundred real stars!",
+   "plain": "Ugly sweater contest! Mine has two hundred real stars!",
+   "sub": "Ugly sweater contest!\nMine has two hundred real stars!"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flatly] Mine says no.",
+   "plain": "Mine says no.",
+   "sub": "Mine says no."
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[curious] No to what?",
+   "plain": "No to what?",
+   "sub": "No to what?"
+  },
+  {
+   "id": "L4",
+   "who": "RAE",
+   "text": "[flatly] Yes.",
+   "plain": "Yes.",
+   "sub": "Yes."
+  },
+  {
+   "id": "L5",
+   "who": "MAGS",
+   "text": "[bright, chirpy announcer] Holiday contest! Totally optional! I'm taking names.",
+   "plain": "Holiday contest! Totally optional! I'm taking names.",
+   "sub": "Holiday contest! Totally optional!\nI'm taking names."
+  },
+  {
+   "id": "L6",
+   "who": "PIP",
+   "text": "[gasps, eager] Pick me! Watch this!",
+   "plain": "Pick me! Watch this!",
+   "sub": "Pick me! Watch this!"
+  },
+  {
+   "id": "L7",
+   "who": "RAE",
+   "text": "[flatly, unimpressed] That was my coffee.",
+   "plain": "That was my coffee.",
+   "sub": "That was my coffee."
+  },
+  {
+   "id": "L8",
+   "who": "MAGS",
+   "text": "[dramatic, drumroll voice] And the winner is... me!",
+   "plain": "And the winner is... me!",
+   "sub": "And the winner is...\nme!"
+  },
+  {
+   "id": "L9",
+   "who": "PIP",
+   "text": "[outraged squeak] But you're the judge!",
+   "plain": "But you're the judge!",
+   "sub": "But you're the judge!"
+  },
+  {
+   "id": "L10",
+   "who": "MAGS",
+   "text": "[cheerful] And the judge loves it! Second place works Christmas Eve!",
+   "plain": "And the judge loves it! Second place works Christmas Eve!",
+   "sub": "And the judge loves it!\nSecond place works Christmas Eve!"
+  },
+  {
+   "id": "L11",
+   "who": "PIP",
+   "text": "[forced cheer, voice cracking] Yay...",
+   "plain": "Yay...",
+   "sub": "Yay..."
+  },
+  {
+   "id": "L12",
+   "who": "RAE",
+   "text": "[flatly] That's why mine says no.",
+   "plain": "That's why mine says no.",
+   "sub": "That's why mine says no."
+  }
+ ]
+}

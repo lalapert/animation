@@ -1049,6 +1049,30 @@
   "length_test": "short"
  },
  {
+  "folder": "vm19-ugly-sweater",
+  "t": 0.5,
+  "series": "vm",
+  "ep": 19,
+  "lines": [
+   "SHE'S",
+   "HAPPY?!"
+  ],
+  "hl": [
+   "HAPPY"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
+ },
+ {
   "folder": "vl18-clone-day",
   "t": 0.5,
   "series": "vl",
