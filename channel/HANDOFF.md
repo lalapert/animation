@@ -1,5 +1,7 @@
 # Void Mart · Volt Labs · 공포(STILL RECORDING) 제작 인계 (2026-11-26, 이전 세션 session_01LkDBK4iy6rfiAGrGtNUTyR)
 
+> **공포(STILL RECORDING) 중단(2026-12-09). 재개는 작가 지시가 있을 때.**
+
 **시작 전에 읽을 것:** `channel/PRODUCTION.md`(맨 위 HOLD 단락과 Quality bar), `channel/scripts/TEMPLATE.md`, `channel/LOG.md`의 마지막 40줄.
 
 **저장소와 브랜치:** `lalapert/animation`, `claude/wonderful-carson-ck1yo6`. 같은 환경을 쓰고, ElevenLabs 키는 프록시가 넣는다. 스크립트는 헤더에 `xi-api-key: proxy-injected`를 보낸다.

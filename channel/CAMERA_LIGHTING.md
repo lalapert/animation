@@ -31,16 +31,18 @@ function setT(g, z){ const s=S(z); g.setTransform(1,0,0,1,0,0); g.translate(CAM.
 // Crash zoom: k = dt<.13 ? (dt/.13)**2 : 1+.09*Math.exp(-(dt-.13)*8)*Math.sin((dt-.13)*26)
 // Handheld: shx = 5*sin(t*9.7+p)+3*sin(t*17.3), shy = 4*sin(t*11.3+p)+2*sin(t*19.1), roll = .004*sin(t*6.1)  (fixed-seed phase)
 ```
-- **One move per shot**, picked from:
-  - dolly zoom
-  - slow push-in
-  - crash zoom
-  - whip pan
-  - focus pull
-  - light handheld
-  - low angle or tilt
-- Never use the same move twice in a row.
-- A completely still frame lasts no more than about 2.6 s.
+- **Camera rules (review session, 12/10; replace the earlier "one move per shot" summary):**
+  - Move only for a reason: the speaker changes, an object enters, or a reaction is shown.
+  - Reframe for every line of dialogue.
+  - The lead fills the frame. No empty band of ceiling at the top or floor at the bottom.
+  - Characters look at each other or at an object, never just stand facing the camera.
+  - Hold the camera still while a laugh beat plays inside the frame.
+  - Scene transitions pass through an object.
+  - Available moves when there is a reason: dolly zoom, slow push-in, crash zoom, whip pan, focus pull, light handheld, low angle or tilt.
+- **Motion (review session's 12/9 frame analysis):**
+  - A big pose change goes: anticipation (a slight move the opposite way), then 1–2 smear frames, then the cut, then a spring on arrival.
+  - A pose-drawing change always overlaps a camera move or a scale change. Swapping only the drawing looks choppy.
+  - Drawings change every 2 frames (12 per second); the camera moves every frame.
 
 ### 3.2 Depth: at least 3 layers plus a blurred foreground
 | Layer | z |

@@ -1,5 +1,7 @@
 # Void Mart universe — production runbook (toon series)
 
+> **STILL RECORDING (horror) is stopped (2026-12-09). Resume only on the owner's instruction.**
+
 Read this whole file before you start. Report progress and the result in Korean. Owner: 연 (call them 작가님).
 
 > **RESUMED (review-session decision, delegated by the owner, 2026-11-26 16:45 KST): production restarts with the scheduled run of 11/27 03:41.** The 11/23 hold is over. Owner 11/26: "랩은 시즌1까지 계속 해" (Volt Labs continues to the end of season 1, LAB_SERIES.md §2), "나머지는 검토 세션이 정할거야". Length test (one change at a time): see §2.2 length. Still NOT applied: dialogue gaps of 0.3 s or less, dropping the end card, full 9:16 horror. The first episode made after the restart is pushed and its path and commit sent to the review session before it is scheduled; with no answer in 3 hours, schedule it on our own checks.
