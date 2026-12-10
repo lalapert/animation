@@ -1023,5 +1023,29 @@
   ],
   "drawn": true,
   "length_test": "short"
+ },
+ {
+  "folder": "vm18-dennis-birthday",
+  "t": 0.5,
+  "series": "vm",
+  "ep": 18,
+  "lines": [
+   "HE PAID",
+   "FOR IT?!"
+  ],
+  "hl": [
+   "PAID"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "short"
  }
 ]

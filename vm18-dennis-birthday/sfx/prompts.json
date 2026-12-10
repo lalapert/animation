@@ -1,0 +1,42 @@
+{
+ "beep": [
+  0.5,
+  "a microwave oven button beep, one short electronic beep",
+  "copied from vl06-lab-inspection via vm17 (the card reader)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17 (the cone flies)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm16-security-footage via vm17 (MAGS, the glow)"
+ ],
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm16-security-footage via vm17 (room tone)"
+ ],
+ "horn": [
+  0.8,
+  "a single short paper party horn blowout toot, a cheerful kazoo-like bleat, one toot only",
+  "new for vm18 (Pip's party horn)"
+ ],
+ "snap": [
+  0.6,
+  "a plastic glow stick being bent and snapped to activate it, one crisp small plastic crack",
+  "new for vm18 (Rae cracks the glow stick)"
+ ],
+ "blow": [
+  1.0,
+  "one big cartoon puff of breath blowing out birthday candles, a strong whooshing exhale",
+  "new for vm18 (Dennis blows)"
+ ],
+ "printer": [
+  2.0,
+  "a small thermal receipt printer printing a long receipt, fast mechanical buzzing chatter",
+  "new for vm18 (MAGS prints the receipt)"
+ ]
+}

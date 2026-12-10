@@ -1,0 +1,97 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "DENNIS": {
+   "voice_id": "4vRkwG6IFLYddvxhEKmU",
+   "name": "VM Dennis",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "PIP",
+   "text": "[excited, sing-song] Happy birthday, Dennis! All from aisle three!",
+   "plain": "Happy birthday, Dennis! All from aisle three!",
+   "sub": "Happy birthday, Dennis!\nAll from aisle three!"
+  },
+  {
+   "id": "L2",
+   "who": "DENNIS",
+   "text": "[touched, slow, a little choked up] You guys... Is the cake milk?",
+   "plain": "You guys... Is the cake milk?",
+   "sub": "You guys...\nIs the cake milk?"
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[proud, bouncy] Twelve cartons! Make a wish!",
+   "plain": "Twelve cartons! Make a wish!",
+   "sub": "Twelve cartons!\nMake a wish!"
+  },
+  {
+   "id": "L4",
+   "who": "RAE",
+   "text": "[flatly] It's a glow stick.",
+   "plain": "It's a glow stick.",
+   "sub": "It's a glow stick."
+  },
+  {
+   "id": "L5",
+   "who": "MAGS",
+   "text": "[bright, chirpy cashier] Party total: forty-two dollars! Paid by the birthday boy!",
+   "plain": "Party total: forty-two dollars! Paid by the birthday boy!",
+   "sub": "Party total: forty-two dollars!\nPaid by the birthday boy!"
+  },
+  {
+   "id": "L6",
+   "who": "RAE",
+   "text": "[flatly, quietly kind] I got it.",
+   "plain": "I got it.",
+   "sub": "I got it."
+  },
+  {
+   "id": "L7",
+   "who": "DENNIS",
+   "text": "[sniffling, overwhelmed with joy] Best... birthday... ever.",
+   "plain": "Best... birthday... ever.",
+   "sub": "Best... birthday... ever."
+  }
+ ]
+}

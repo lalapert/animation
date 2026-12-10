@@ -1,0 +1,57 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "horn": {
+   "fx": "horn",
+   "g": -29,
+   "align": true
+  },
+  "snap": {
+   "fx": "snap",
+   "g": -27,
+   "align": true
+  },
+  "blow": {
+   "fx": "blow",
+   "g": -27,
+   "align": true
+  },
+  "printer": {
+   "fx": "printer",
+   "g": -30,
+   "align": true
+  },
+  "beep": {
+   "fx": "beep",
+   "g": -31,
+   "align": true
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -29,
+   "align": true
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  }
+ }
+}
