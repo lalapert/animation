@@ -28,7 +28,7 @@ const DX = 540, DY = CT + 4, DS = 120, du = DS / 100;         // Dennis, sitting
 const MG = { x: 540, y: 112, s: 170 };
 const MAGSF = MG.y + 54 * MG.s / 100;
 const SLOT = { x: MG.x + 10, y: MG.y + 84 * MG.s / 100 };     // the receipt comes out under the dome
-const STICK = { x: 584, y0: CT - 132, y1: CT - 202 };         // the glow stick, planted in the top right carton
+const STICK = { x: 600, y0: CT - 132, y1: CT - 312 };         // the glow stick, planted in the top right carton
 const READER = { x: 1010, y: CT - 40 };                       // the card reader on the register's side
 function signText(g, s, x, y, size, col, align = 'center', lw = 8) {
   g.font = `400 ${size}px "Bungee"`; g.textAlign = align; g.textBaseline = 'middle'; g.lineJoin = 'round';
@@ -59,13 +59,14 @@ const CAM = {
   OPEN: [420, 1118, 1.74, 1.8],                               // frame 1: Pip toots the horn at Dennis in his cone hat, the cake
   DEN_CU: [540, 970, 3.2, 3.2],                               // "Is the cake milk?" (held)
   PIP_CU: [300, 1150, 2.3, 2.3],                              // "Twelve cartons! Make a wish!" (held; captions on the tablecloth)
-  CRACK: [560, 1140, 2.6, 2.6],                               // Rae snaps the glow stick and plants it (held)
+  CRACK: [650, 1060, 3.0, 3.0],                               // INSERT: Rae's hand snaps the glow stick (it lights), follows it to the cake
   BLOW: [420, 1080, 1.5, 1.6],                                // the inhale (push), the blow, the cone onto Pip (held)
-  RAE_CU: [860, 1116, 1.9, 1.9],                              // "It's a glow stick." (held; captions on the tablecloth)
+  RAE_CU: [820, 1116, 1.9, 1.9],                              // "It's a glow stick." (held; captions on the tablecloth)
   RECEIPT: [540, 262, 3.4, 1.75],                             // MAGS; tilt down with the receipt to Dennis (then held)
   RAE_PAY: [870, 1080, 1.8, 1.8],                             // "I got it." the card, PAID (held)
   END: [560, 1040, 1.4, 1.18],                                // "Best... birthday... ever." pull back for the card
 };
+CAM.CRACK.k = [[TL.CRACK + .45, { x: 650, y: 1060, z: 3.0 }], [TL.CRACK + .85, { x: 610, y: 1110, z: 2.7 }]];
 CAM.BLOW.k = [[TL.INH - .05, { x: 420, y: 1080, z: 1.5 }], [TL.BLOW + .08, { x: 420, y: 1060, z: 1.6 }]];
 CAM.RECEIPT.k = [[TL.PRINT + .35, { x: 540, y: 262, z: 3.4 }], [w2('L5', 'paid') - .12, { x: 690, y: 1110, z: 1.75 }]];
 CAM.END.k = [[V.L7.t + .3, { x: 560, y: 1040, z: 1.4 }], [endOf('L7') - .1, { x: 540, y: 1000, z: 1.18 }]];
@@ -171,12 +172,14 @@ function drawCake(g) {
   if (K2.on) k2Contact(g, DX, CT, 104, 12, k2Light().contact);
   CAKE.forEach((row, r) => row.forEach(i => carton(g, DX + i * 34, CT - r * 44)));
 }
+const GLOW = '#ff3cf0', GLOW_DARK = '#76306f';             // the glow stick: dark magenta until the snap, then hot magenta
 function glowStick(g, x, ya, yb, lit, bend = 0) {             // from (x, ya) to (x, yb); bend > 0 kinks it in the middle
-  const mx = x + bend * 14, my = (ya + yb) / 2;
-  g.save(); g.lineCap = 'round';
-  g.strokeStyle = TOON.ink; g.lineWidth = 15; g.beginPath(); g.moveTo(x, ya); g.lineTo(mx, my); g.lineTo(x, yb); g.stroke();
-  g.strokeStyle = lit ? '#b8ff5a' : '#d8e8c8'; g.lineWidth = 9; g.stroke();
-  if (lit) { g.strokeStyle = '#f4ffd8'; g.lineWidth = 3; g.beginPath(); g.moveTo(x - 1, ya - 3); g.lineTo(mx - 1, my); g.stroke(); }
+  const mx = x + bend * 40, my = (ya + yb) / 2;
+  g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+  g.strokeStyle = TOON.ink; g.lineWidth = 45; g.beginPath(); g.moveTo(x, ya); g.lineTo(mx, my); g.lineTo(x, yb); g.stroke();
+  g.strokeStyle = lit ? GLOW : GLOW_DARK; g.lineWidth = 27; g.stroke();
+  if (lit) { g.strokeStyle = '#ffffff'; g.lineWidth = 10; g.beginPath(); g.moveTo(x, ya + 4); g.lineTo(mx, my); g.lineTo(x, yb - 4); g.stroke(); }
+  else { g.strokeStyle = 'rgba(255,255,255,.18)'; g.lineWidth = 6; g.beginPath(); g.moveTo(x - 6, ya + 8); g.lineTo(mx - 6, my); g.stroke(); }
   g.restore();
 }
 function cone(g, x, y, k, rot = 0) {                          // the yellow caution cone (base centre at x, y; k = scale)
@@ -344,6 +347,11 @@ function dennisOpts(t) {
 }
 
 // ---------------------------------------------------------------- Rae: the glow stick (left hand), the card (right hand)
+function stickInHand(t, hx, hy) {                             // the stick's ends in her hand (for the drawing and the glow)
+  if (t < TL.CRACK + .45) { const rot = -.42 * (1 - smooth(TL.CRACK + .45, TL.CRACK + .8, t)), s = Math.sin(rot), c = Math.cos(rot);
+    return { rot, a: [hx + 120 * s, hy - 120 * c], b: [hx - 120 * s, hy + 120 * c] }; }
+  return { rot: 0, a: [hx, hy - 90], b: [hx, hy + 90] };
+}
 const RREST = { x: -8, y: -23 };
 const loc = (x, y) => ({ x: (x - RX) / u, y: (y - CT) / u });
 const SNAP = loc(650, CT - 236), PLANT = loc(STICK.x + 6, (STICK.y0 + STICK.y1) / 2), TAP = loc(READER.x, READER.y - 6);
@@ -384,8 +392,9 @@ function drawRaeHere(g, t) {
   const l = raeLeft(t);
   if (l && t < TL.CRACK + .95) {                              // the stick in her left hand (snapped and lit at CRACK)
     const hx = RX + l.x * u, hy = y + l.y * u, lit = t >= TL.CRACK, bend = t >= TL.CRACK - .12 && t < TL.CRACK ? 1 : 0;
-    if (t < TL.CRACK + .45) { g.save(); g.translate(hx, hy); g.rotate(-1.1 * (1 - smooth(TL.CRACK + .45, TL.CRACK + .8, t))); glowStick(g, 0, -40, 40, lit, bend); g.restore(); }
-    else glowStick(g, hx, hy - 35, hy + 35, true);
+    const p = stickInHand(t, hx, hy);
+    if (t < TL.CRACK + .45) { g.save(); g.translate(hx, hy); g.rotate(p.rot); glowStick(g, 0, -120, 120, lit, bend); g.restore(); }
+    else glowStick(g, hx, hy - 90, hy + 90, true);
     tHand(g, hx, hy, 9.5 * u, TOON.rae.skin, TOON.rae.skinS);
   }
   const r = raeRight(t);
@@ -483,13 +492,25 @@ function emitters(cam, t) {
   at(cast);
   em.fillStyle = '#7ef0ff'; em.beginPath(); em.roundRect(916, CT - 96, 118, 50, 6); em.fill();                       // the register screen
   em.fillStyle = '#ff6f8a'; em.beginPath(); em.arc(MG.x, MAGSF, 22 * MG.s / 100, 0, 6.2832); em.fill();           // MAGS's eye
-  if (t >= TL.CRACK) {                                                                                                // the glow stick
-    const l = raeLeft(t); em.fillStyle = '#b8ff5a'; em.strokeStyle = '#b8ff5a'; em.lineWidth = 16; em.lineCap = 'round'; em.beginPath();
-    if (l && t < TL.CRACK + .95) { const hx = RX + l.x * u, hy = CT + l.y * u; em.moveTo(hx - 30, hy - 30); em.lineTo(hx + 30, hy + 30); }
-    else { em.moveTo(STICK.x, STICK.y0); em.lineTo(STICK.x, STICK.y1); }
-    em.stroke();
-  }
   if (t >= TL.PAID && t < TL.PAID + .6) { em.fillStyle = '#8dff7a'; em.beginPath(); em.roundRect(READER.x - 16, READER.y + 2, 32, 10, 3); em.fill(); }
+}
+const GE = document.createElement('canvas'); GE.width = W / 2; GE.height = H / 2; const ge = GE.getContext('2d');
+function stickGlow(g, cam, t) {                               // the glow stick's own wide bloom (white core, magenta halo)
+  if (t < TL.CRACK) return;
+  const P = plane(cam, 0), l = raeLeft(t);
+  let A, B;
+  if (l && t < TL.CRACK + .95) { const hx = RX + l.x * u, hy = CT + l.y * u, p = stickInHand(t, hx, hy); A = p.a; B = p.b; }
+  else { A = [STICK.x, STICK.y1]; B = [STICK.x, STICK.y0]; }
+  const kick = 1 + 1.4 * Math.exp(-(t - TL.CRACK) / .14);   // a flash at the snap
+  ge.setTransform(1, 0, 0, 1, 0, 0); ge.clearRect(0, 0, GE.width, GE.height);
+  ge.setTransform(P.Z / 2, 0, 0, P.Z / 2, P.ex / 2, P.ey / 2); ge.lineCap = 'round';
+  ge.strokeStyle = GLOW; ge.lineWidth = 34; ge.beginPath(); ge.moveTo(A[0], A[1]); ge.lineTo(B[0], B[1]); ge.stroke();
+  ge.strokeStyle = '#ffd6fb'; ge.lineWidth = 12; ge.stroke();
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'lighter';
+  const zr = clamp(P.Z / 2, .6, 2);
+  g.filter = `blur(${(14 * zr).toFixed(1)}px)`; g.globalAlpha = Math.min(1, .42 * kick); g.drawImage(GE, 0, 0, W, H);
+  g.filter = `blur(${(48 * zr).toFixed(1)}px)`; g.globalAlpha = Math.min(1, .5 * kick); g.drawImage(GE, 0, 0, W, H);
+  g.restore();
 }
 function bloom(g) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'lighter';
@@ -575,7 +596,7 @@ function drawScene(t) {
   if (fg) { const L = k2Layer(SC, 3), lc = L.getContext('2d'); lc.setTransform(1, 0, 0, 1, 0, 0); lc.clearRect(0, 0, W, H); lc.filter = 'none'; setPlane(lc, fg); drawFG(lc, tq);
     c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = `blur(${Math.max(8, coc(cam, ZD.fg)).toFixed(1)}px)`; c.drawImage(L, 0, 0); c.restore(); }
   c.setTransform(1, 0, 0, 1, 0, 0);
-  emitters(cam, tq); bloom(c);
+  emitters(cam, tq); bloom(c); stickGlow(c, cam, tq);
   wipes(c, t);
   grain(c, t);
 }
