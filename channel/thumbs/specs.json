@@ -1047,5 +1047,29 @@
   ],
   "drawn": true,
   "length_test": "short"
+ },
+ {
+  "folder": "vl18-clone-day",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 18,
+  "lines": [
+   "5 OF",
+   "ME?!"
+  ],
+  "hl": [
+   "5"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

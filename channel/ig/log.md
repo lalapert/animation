@@ -39,3 +39,4 @@
 | 12/9 10:00 | vm17-inventory-night | 2 Negative Command | Never count the 1 shelf with no end on inventory night | Keep counting or run? Tell me. | no |
 | 12/10 10:00 | vl17-giant-robot | 24 The Reveal | Why my 50-foot doom robot won't crush a single flower | Giant robot: doom or flowers? Tell me. | no |
 | 12/11 10:00 | vm18-dennis-birthday | 2 Negative Command | Never let your coworkers plan your birthday from aisle 3 | Best party or worst party? Tell me. | no |
+| 12/12 10:00 | vl18-clone-day | 2 Negative Command | Never clone yourself five times if you want coffee | Who's the real boss: Vera or Cleo? Tell me. | no |

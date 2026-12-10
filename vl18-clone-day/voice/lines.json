@@ -1,0 +1,123 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  },
+  "MINIS": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt, raised five semitones (the mini clones)",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   },
+   "pitch": 5
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[triumphant, shouting] Five clones of me! Finally, someone to fetch my coffee!",
+   "plain": "Five clones of me! Finally, someone to fetch my coffee!",
+   "sub": "Five clones of me!\nFinally, someone to fetch my coffee!"
+  },
+  {
+   "id": "L2",
+   "who": "MINIS",
+   "text": "[bossy, squeaky] Fetch your own coffee!",
+   "plain": "Fetch your own coffee!",
+   "sub": "Fetch your own coffee!"
+  },
+  {
+   "id": "L3",
+   "who": "CLEO",
+   "text": "[deadpan, flat] Which one is the real you?",
+   "plain": "Which one is the real you?",
+   "sub": "Which one is the real you?"
+  },
+  {
+   "id": "L4",
+   "who": "MINIS",
+   "text": "[all at once, squeaky] Me! Me! Me!",
+   "plain": "Me! Me! Me!",
+   "sub": "Me! Me! Me!"
+  },
+  {
+   "id": "L5",
+   "who": "VERA",
+   "text": "[indignant, shouting] I'm the real one! I'm the boss!",
+   "plain": "I'm the real one! I'm the boss!",
+   "sub": "I'm the real one!\nI'm the boss!",
+   "noctx": true
+  },
+  {
+   "id": "L6",
+   "who": "MINIS",
+   "text": "[bossy, squeaky] No, I'M the boss!",
+   "plain": "No, I'M the boss!",
+   "sub": "No, I'M the boss!"
+  },
+  {
+   "id": "L7",
+   "who": "CLEO",
+   "text": "[deadpan] They're exactly like you.",
+   "plain": "They're exactly like you.",
+   "sub": "They're exactly like you."
+  },
+  {
+   "id": "L8",
+   "who": "VERA",
+   "text": "[frantic, shouting] Cleo! Get rid of them! Keep one!",
+   "plain": "Cleo! Get rid of them! Keep one!",
+   "sub": "Cleo! Get rid of them!\nKeep one!"
+  },
+  {
+   "id": "L9",
+   "who": "MINIS",
+   "text": "[sweet, tiny] Coffee, boss?",
+   "plain": "Coffee, boss?",
+   "sub": "Coffee, boss?"
+  },
+  {
+   "id": "L10",
+   "who": "VERA",
+   "text": "[outraged, shouting] I'M the boss!",
+   "plain": "I'M the boss!",
+   "sub": "I'M the boss!"
+  },
+  {
+   "id": "L11",
+   "who": "VERA",
+   "text": "[meek, small] ...Coffee, boss?",
+   "plain": "...Coffee, boss?",
+   "sub": "...Coffee, boss?"
+  },
+  {
+   "id": "L12",
+   "who": "CLEO",
+   "text": "[smug, deadpan] Two sugars.",
+   "plain": "Two sugars.",
+   "sub": "Two sugars."
+  }
+ ]
+}

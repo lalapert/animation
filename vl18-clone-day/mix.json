@@ -1,0 +1,36 @@
+{
+ "seed": 18,
+ "voice_db": 0,
+ "music_db": -10,
+ "duck_db": 12,
+ "tone_db": -50,
+ "hum_db": -61,
+ "plr_db": 11.0,
+ "min_margin_db": 8,
+ "pan": {"VERA": -0.2, "CLEO": 0.22, "MINIS": 0.05},
+ "voices": {
+  "L2": {"double": true, "double_pan": 0.35},
+  "L4": {"double": true, "double_pan": -0.3},
+  "L6": {"double": true, "double_pan": 0.35}
+ },
+ "grains": {
+  "cloth": {"len": 0.45, "merge": 0.3, "thr": 0.3}
+ },
+ "foley": {
+  "hum": {"fx": "hum", "g": -40, "space": "lab", "loop": true, "fin": 0.2, "fout": 0.3, "duck": 6, "lp": 900},
+  "cloth": {"grain": "cloth", "g": -22, "space": "close", "vary": 0.8},
+  "teleport": {"fx": "teleport", "g": -20, "space": "lab", "align": true},
+  "reappear": {"fx": "reappear", "g": -22, "space": "lab", "align": true},
+  "clank": {"fx": "clank", "g": -22, "space": "lab", "align": true},
+  "door_fall": {"fx": "door_fall", "g": -20, "space": "lab", "align": true},
+  "flop": {"fx": "flop", "g": -19, "space": "close", "align": true},
+  "whoosh": {"fx": "whoosh", "g": -24, "space": "lab", "align": true},
+  "steps": {"fx": "steps", "g": -27, "space": "lab", "loop": true, "fin": 0.05, "fout": 0.15},
+  "pour": {"fx": "pour", "g": -26, "space": "close", "align": true, "dur": 0.9, "fout": 0.2},
+  "sip": {"fx": "sip", "g": -22, "space": "close", "align": true},
+  "blip": {"fx": "blip", "g": -22, "space": "close", "align": true},
+  "servo": {"fx": "servo", "g": -23, "space": "lab", "align": true},
+  "sparkle": {"fx": "sparkle", "g": -27, "space": "lab", "align": true},
+  "bloom": {"fx": "bloom", "g": -22, "space": "lab", "align": true}
+ }
+}

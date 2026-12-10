@@ -1,0 +1,77 @@
+{
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl15-drone-army (via vl17-giant-robot)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vl15-drone-army (via vl17-giant-robot)"
+ ],
+ "blip": [
+  0.5,
+  "a short friendly electronic computer blip",
+  "copied from vl15-drone-army (via vl17-giant-robot)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm17-inventory-night (via vl17-giant-robot)"
+ ],
+ "servo": [
+  0.8,
+  "a mechanical arm gauntlet powering on: a short servo whir and two clicks",
+  "copied from vl04-laser-pointer (via vl17-giant-robot)"
+ ],
+ "pour": [
+  2.0,
+  "hot tea poured from a small teapot into a ceramic cup, close, quiet room, no music",
+  "copied from vl16-3-am-run (via vl17-giant-robot)"
+ ],
+ "hum": [
+  3.0,
+  "a sci-fi ray cannon idling: a low warm electrical hum with a soft sparkle",
+  "copied from vl01-day-one (via vl17-giant-robot)"
+ ],
+ "bloom": [
+  0.6,
+  "a flower bud popping open in a cartoon: one soft bright cute pop with a tiny springy sparkle, no music",
+  "copied from vl17-giant-robot"
+ ],
+ "steps": [
+  4.0,
+  "one person walking slowly in soft sneakers on a hard vinyl floor in a small quiet shop at night, six separate unhurried footsteps, close, no music, no voices",
+  "copied from vm08-lost-and-found (via vm13-rewards-program) (via vl16-3-am-run)"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift (via vm15) (via vm16-security-footage) (via vl16-3-am-run)"
+ ],
+ "clank": [
+  0.6,
+  "a small tin toy robot stopping: a light metallic clank",
+  "copied from sr04-toy-garden (via vl12-robo-cleo) (via vl16-3-am-run)"
+ ],
+ "teleport": [
+  1.6,
+  "an old phone booth teleporter firing: a crackling electric zap that rises fast, a bright buzzing surge, then one sharp pop, no music, no voice",
+  "copied from vl16-3-am-run"
+ ],
+ "door_fall": [
+  1.4,
+  "a tall metal and glass phone booth door falling off its hinges and slapping flat onto a tiled shop floor: one loud flat clatter, a short rattle, no music",
+  "copied from vl16-3-am-run"
+ ],
+ "reappear": [
+  1.2,
+  "a magic potion wearing off: a short fizzing crackle of sparkles ending in one soft pop, no music",
+  "copied from vl08-invisible (via vl16-3-am-run)"
+ ],
+ "flop": [
+  0.8,
+  "a person flopping face down onto a wooden shop counter: one soft heavy body thump with a small rattle of things on the counter, close, no voice",
+  "copied from vl16-3-am-run"
+ ]
+}

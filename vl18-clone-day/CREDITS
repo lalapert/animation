@@ -1,0 +1,8 @@
+Volt Labs, episode 18: "Clone Day" (2026). Original characters, story, pictures and music. Part of the Void Mart universe.
+
+Pictures: drawn in code (canvas 2D) with the Volt Labs kit (channel/brand/lab.js, channel/brand/labkit.js), the movement helpers (channel/brand/travel.js) and the shared toon kit (channel/brand/toon.js, channel/brand/vmkit.js). The clone machine, the mini Veras' legs, the coffee maker and the mugs are drawn in film.js, with the pinhole camera, depth planes and light of channel/CAMERA_LIGHTING.md.
+Fonts: Bungee (The Bungee Project Authors), Fredoka (The Fredoka Project Authors) and VT323 (Peter Hull), SIL Open Font License 1.1.
+Voices: ElevenLabs text-to-speech, model eleven_v4.
+  Dr. Vera Volt: "LAB Vera Volt" and Cleo: "LAB Cleo" (ElevenLabs Voice Design, made for this show). The mini Veras: Vera's voice raised five semitones.
+Sound effects: generated with ElevenLabs Sound Effects (prompts in sfx/prompts.json; all copied from earlier episodes).
+Music: original score for the Volt Labs band (tools/band.py, cued in tools/score.py) played with CC0 samples from VSCO 2 Community Edition and VCSL.
