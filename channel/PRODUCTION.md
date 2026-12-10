@@ -167,6 +167,10 @@ Read the style text only (`curl -sS https://raw.githubusercontent.com/lemomo-ai/
     - Length is NOT a rule yet: decided after the 4 length-test pairs.
     - If an episode already made fails the first two, fix only the opening shot; never remake the whole episode.
 
+13. **Gag props and frame-0 bottom (review-session decision, not the owner's, 2026-12-10 12:25 KST), from the next episode:**
+    - A prop that carries a gag must be a different color family from the character or background directly behind it, and at least 20% of frame height at the moment the gag lands. A scripted "insert" is a shot where that prop is the subject.
+    - Frame 0's lower ~30% (where platform text sits): no key drawing there, but 2-3 blurred foreground props (balloons, gifts, etc.) from 0 s so it is not a single flat band.
+
 ## 4. When something fails
 
 - No Metricool tools in the session: still make, check, commit and push; log `ready, not scheduled (no Metricool connector)` with the media URL; say so first in the final message.
