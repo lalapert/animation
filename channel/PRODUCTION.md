@@ -178,6 +178,12 @@ Read the style text only (`curl -sS https://raw.githubusercontent.com/lemomo-ai/
     - Report those 2 Void Mart episodes' 48 h numbers (YouTube views, average view %, IG 3-s skip rate) next to VM16 and VM17. If Metricool's YouTube value is frozen, write "no value"; never fill in an estimate.
     - Air days/times, the length rule, and the already scheduled VM18 (12/11) and VL18 (12/12) are unchanged.
 
+15. **Punchline framing, frame-0 caption, cover wording (review-session decision, not the owner's, 2026-12-11 10:56 KST), from the 12/11 15:41 run:**
+    - At each punchline the lead or the gag prop fills at least 40% of frame height. Wide shots only to establish a situation, never at the moment a laugh lands.
+    - The frame-0 caption never sits on a bright band or prop: use a dark backing box or move it.
+    - Cover wording must not repeat any of the last 10 covers' wording; compare against that list before writing.
+    - Usage: one episode per run; check frames mainly with strip images; do not repeat the same check.
+
 ## 4. When something fails
 
 - No Metricool tools in the session: still make, check, commit and push; log `ready, not scheduled (no Metricool connector)` with the media URL; say so first in the final message.
