@@ -184,6 +184,10 @@ Read the style text only (`curl -sS https://raw.githubusercontent.com/lemomo-ai/
     - Cover wording must not repeat any of the last 10 covers' wording; compare against that list before writing.
     - Usage: one episode per run; check frames mainly with strip images; do not repeat the same check.
 
+16. **VM20 conditions and YouTube timing (review-session decision, not the owner's, 2026-12-11 16:54 KST), from the 12/12 03:41 run:**
+    - Void Mart 20 is *The Note* (third-clerk thread). It must stand alone: within the first 3 s, the screen or the first line re-states the premise (two employees, yet a third one exists). Title and cover wording must not repeat Void Mart 16's, but must show it is the same third-employee thread. The report names the hypothesis being tested in one line: "the subject: a store video or record reveals a secret about the staff".
+    - Performance check: YouTube views count toward averages and the "안 터짐" verdict only for posts at least 5 days old; Instagram and TikTok stay at 48 h. In the report, mark YouTube numbers of posts under 5 days old as "미확정".
+
 ## 4. When something fails
 
 - No Metricool tools in the session: still make, check, commit and push; log `ready, not scheduled (no Metricool connector)` with the media URL; say so first in the final message.
