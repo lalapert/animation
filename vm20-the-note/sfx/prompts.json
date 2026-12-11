@@ -1,0 +1,62 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm16-security-footage via vm17 (room tone) (reused from vm19-ugly-sweater)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17, vm18 (the star flies, the ornament wipes) (reused from vm19-ugly-sweater)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm16-security-footage via vm17, vm18 (the sweater stars twinkle) (reused from vm19-ugly-sweater)"
+ ],
+ "run_lab": [
+  3.0,
+  "one person running fast in sneakers across a bare concrete floor, ten separate quick footsteps, dry, no music, no voices",
+  "generated 11/13 in vl04-laser-pointer's run, used here (reused from vl06-lab-inspection)"
+ ],
+ "knock": [
+  1.2,
+  "three polite knocks on a wooden door",
+  "reused from vl02-obedience-ray"
+ ],
+ "stamp": [
+  0.6,
+  "a rubber stamp slammed onto paper on a wall, a firm thump",
+  "reused from vl03-help-wanted"
+ ],
+ "tear": [
+  0.6,
+  "a strip of paper torn off a flyer, one quick rip",
+  "reused from vm08-lost-and-found"
+ ],
+ "page": [
+  0.5,
+  "a single sheet of stiff paper picked up and held out: one crisp paper rustle, close, quiet room, no music",
+  "reused from vm08-lost-and-found"
+ ],
+ "catch": [
+  0.8,
+  "small hands softly catching a dry leaf, tiny papery crinkle",
+  "copied from the-last-leaf (reused from vl19-rocket-boots)"
+ ],
+ "flutter": [
+  2.0,
+  "a single dry leaf fluttering and tumbling down through still air, very soft papery flutter",
+  "copied from the-last-leaf (reused from vl09-self-destruct)"
+ ],
+ "mags_servo": [
+  1.0,
+  "a small ceiling-mounted robot camera turning on its mount: one short soft electric servo motor whir, close, quiet shop, no music",
+  "reused from vm06-employee-of-the-month"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift (via vm15) (reused from vm16-security-footage)"
+ ]
+}

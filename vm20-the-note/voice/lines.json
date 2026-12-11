@@ -1,0 +1,123 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "PIP",
+   "text": "[tearful, moved] Rae, only two of us work here. So who left me this note?",
+   "plain": "Rae, only two of us work here. So who left me this note?",
+   "sub": "Rae, only two of us work here.\nSo who left me this note?"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flatly] Not me.",
+   "plain": "Not me.",
+   "sub": "Not me."
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[sniffling, delighted] It says I'm doing great!",
+   "plain": "It says I'm doing great!",
+   "sub": "It says I'm doing great!"
+  },
+  {
+   "id": "L4",
+   "who": "RAE",
+   "text": "[deadpan] Then definitely not me.",
+   "plain": "Then definitely not me.",
+   "sub": "Then definitely not me."
+  },
+  {
+   "id": "L5",
+   "who": "PIP",
+   "text": "[gasps, hopeful] MAGS? Was it you?",
+   "plain": "MAGS? Was it you?",
+   "sub": "MAGS? Was it you?",
+   "asr": "Max, was it you?"
+  },
+  {
+   "id": "L6",
+   "who": "MAGS",
+   "text": "[bright, chirpy salesman] I have no hands. But sticky notes are on sale!",
+   "plain": "I have no hands. But sticky notes are on sale!",
+   "sub": "I have no hands.\nBut sticky notes are on sale!"
+  },
+  {
+   "id": "L7",
+   "who": "RAE",
+   "text": "[flatly, a little puzzled] Someone refilled my coffee. The note says drink water.",
+   "plain": "Someone refilled my coffee. The note says drink water.",
+   "sub": "Someone refilled my coffee.\nThe note says drink water."
+  },
+  {
+   "id": "L8",
+   "who": "PIP",
+   "text": "[determined] I'm writing back!",
+   "plain": "I'm writing back!",
+   "sub": "I'm writing back!"
+  },
+  {
+   "id": "L9",
+   "who": "PIP",
+   "text": "[squealing with joy] We have a pen pal!",
+   "plain": "We have a pen pal!",
+   "sub": "We have a pen pal!"
+  },
+  {
+   "id": "L10",
+   "who": "RAE",
+   "text": "[deadpan] We have a trespasser.",
+   "plain": "We have a trespasser.",
+   "sub": "We have a trespasser."
+  },
+  {
+   "id": "L11",
+   "who": "PIP",
+   "text": "[gasps] Rae! There's one on your back!",
+   "plain": "Rae! There's one on your back!",
+   "sub": "Rae! There's one on your back!"
+  },
+  {
+   "id": "L12",
+   "who": "RAE",
+   "text": "[flatly, secretly touched] ...Not me.",
+   "plain": "...Not me.",
+   "sub": "...Not me."
+  }
+ ]
+}

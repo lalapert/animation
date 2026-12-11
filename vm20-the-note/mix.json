@@ -1,0 +1,84 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "page": {
+   "fx": "page",
+   "g": -29,
+   "align": true
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -29,
+   "align": true
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  },
+  "mags_servo": {
+   "fx": "mags_servo",
+   "g": -30,
+   "align": true,
+   "fout": 0.15
+  },
+  "sip": {
+   "fx": "sip",
+   "g": -27,
+   "align": true,
+   "dur": 0.75,
+   "tail": 0.15
+  },
+  "run_lab": {
+   "fx": "run_lab",
+   "g": -27,
+   "align": true,
+   "dur": 1.1,
+   "fout": 0.15
+  },
+  "stamp": {
+   "fx": "stamp",
+   "g": -26,
+   "align": true
+  },
+  "knock": {
+   "fx": "knock",
+   "g": -27,
+   "align": true,
+   "dur": 0.7
+  },
+  "flutter": {
+   "fx": "flutter",
+   "g": -31,
+   "align": true,
+   "dur": 1.2
+  },
+  "catch": {
+   "fx": "catch",
+   "g": -28,
+   "align": true
+  },
+  "tear": {
+   "fx": "tear",
+   "g": -27,
+   "align": true
+  }
+ }
+}
