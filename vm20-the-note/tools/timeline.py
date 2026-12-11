@@ -63,6 +63,7 @@ for a, b in zip(VO, VO[1:]):
 assert 40 <= DUR <= 45, DUR                         # length_test: current (PRODUCTION.md 2.2): 40-45 s with the card
 assert VO[0]["t"] >= 0 and VO[0]["t"] + LEAD["L1"] <= .3   # item 14: the first line starts within 0.3 s
 V = {v["id"]: v for v in VO}
+V["L5"]["asr_final"] = "MAGS, was it you?"           # the same take: alone it transcribes as "Max", in the film as "Mags"
 end = lambda k: V[k]["t"] + SPEND[k]
 w = lambda k, x, i=0: V[k]["t"] + word(k, x, i)["t0"]
 fw = lambda k: V[k]["t"] + LEAD[k] - .12        # a cut just before the line's first word
