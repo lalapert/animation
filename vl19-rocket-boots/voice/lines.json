@@ -1,0 +1,111 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[triumphant, shouting] Rocket boots! Zero brakes! Brakes are for quitters!",
+   "plain": "Rocket boots! Zero brakes! Brakes are for quitters!",
+   "sub": "Rocket boots! Zero brakes!\nBrakes are for quitters!"
+  },
+  {
+   "id": "L2",
+   "who": "CLEO",
+   "text": "[deadpan, flat] How do you land?",
+   "plain": "How do you land?",
+   "sub": "How do you land?"
+  },
+  {
+   "id": "L3",
+   "who": "VERA",
+   "text": "[smug, casual] Landing is a future problem.",
+   "plain": "Landing is a future problem.",
+   "sub": "Landing is a future problem."
+  },
+  {
+   "id": "L4",
+   "who": "VERA",
+   "text": "[thrilled, shouting over wind] I'm flying! Cleo, I'm flying!",
+   "plain": "I'm flying! Cleo, I'm flying!",
+   "sub": "I'm flying!\nCleo, I'm flying!"
+  },
+  {
+   "id": "L5",
+   "who": "VERA",
+   "text": "[panicked, shouting] Cleo! How do I stop?!",
+   "plain": "Cleo! How do I stop?!",
+   "sub": "Cleo! How do I stop?!"
+  },
+  {
+   "id": "L6",
+   "who": "CLEO",
+   "text": "[deadpan, calling up] Sounds like a future problem.",
+   "plain": "Sounds like a future problem.",
+   "sub": "Sounds like a future problem."
+  },
+  {
+   "id": "L7",
+   "who": "VERA",
+   "text": "[frantic, shouting] When does the fuel run out?!",
+   "plain": "When does the fuel run out?!",
+   "sub": "When does the fuel run out?!"
+  },
+  {
+   "id": "L8",
+   "who": "CLEO",
+   "text": "[flat] Tuesday.",
+   "plain": "Tuesday.",
+   "sub": "Tuesday."
+  },
+  {
+   "id": "L9",
+   "who": "VERA",
+   "text": "[horrified, shouting] It's Monday!",
+   "plain": "It's Monday!",
+   "sub": "It's Monday!"
+  },
+  {
+   "id": "L10",
+   "who": "VERA",
+   "text": "[desperate, shouting] Cleo! Throw me something!",
+   "plain": "Cleo! Throw me something!",
+   "sub": "Cleo! Throw me something!"
+  },
+  {
+   "id": "L11",
+   "who": "VERA",
+   "text": "[quietly, sheepish] ...Thanks.",
+   "plain": "...Thanks.",
+   "sub": "...Thanks."
+  },
+  {
+   "id": "L12",
+   "who": "CLEO",
+   "text": "[deadpan, calm] See you Tuesday.",
+   "plain": "See you Tuesday.",
+   "sub": "See you Tuesday."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl18-clone-day"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vl18-clone-day"
+ ],
+ "rocket": [
+  4.0,
+  "a small homemade rocket motor igniting with a crackle and roaring steadily, close, no music",
+  "copied from vl11-doorbuster"
+ ],
+ "launch": [
+  0.8,
+  "a fast cartoon zip shooting upward, rising whistle and whoosh",
+  "copied from vm04-zero-g-mop"
+ ],
+ "ignite": [
+  1.2,
+  "a small whoosh of hair catching fire, a little crackling flame, cartoon, short",
+  "copied from vm02-exact-change"
+ ],
+ "fizz": [
+  3.0,
+  "a tiny comet fizzing and spinning inside a glass jar: soft crackling sparkler hiss with a faint hum, loopable",
+  "copied from vm07-tip-jar"
+ ],
+ "puff": [
+  1.2,
+  "a small cartoon smoke puff, a soft poof with a little sputter",
+  "copied from vl06-lab-inspection"
+ ],
+ "street_day": [
+  22.0,
+  "a quiet city street in the daytime: distant traffic, a car passing now and then, light wind, faraway footsteps, no voices, no music",
+  "copied from vl08-invisible"
+ ],
+ "catch": [
+  0.8,
+  "small hands softly catching a dry leaf, tiny papery crinkle",
+  "copied from the-last-leaf"
+ ],
+ "swish": [
+  0.6,
+  "a mop swung hard through the air, a wet swish",
+  "copied from vm04-zero-g-mop"
+ ],
+ "cloth_flutter": [
+  0.5,
+  "a single sock flicked through the air: a soft quick fabric flutter, close, quiet room, no music",
+  "copied from vm08-lost-and-found"
+ ],
+ "thud": [
+  0.8,
+  "a heavy metal fire extinguisher slammed down on a lab bench, a solid clank",
+  "copied from vl03-help-wanted"
+ ],
+ "sky_wind": [
+  8.0,
+  "steady strong wind rushing past a person flying fast high above a city, airy roar, loopable, no music, no voices",
+  "new for vl19 (the sky shots)"
+ ]
+}

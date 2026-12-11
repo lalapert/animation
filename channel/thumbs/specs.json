@@ -1095,5 +1095,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vl19-rocket-boots",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 19,
+  "lines": [
+   "HOW DO I",
+   "STOP?!"
+  ],
+  "hl": [
+   "STOP"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

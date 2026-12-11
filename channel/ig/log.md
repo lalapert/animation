@@ -41,3 +41,4 @@
 | 12/11 10:00 | vm18-dennis-birthday | 2 Negative Command | Never let your coworkers plan your birthday from aisle 3 | Best party or worst party? Tell me. | no |
 | 12/12 10:00 | vl18-clone-day | 2 Negative Command | Never clone yourself five times if you want coffee | Who's the real boss: Vera or Cleo? Tell me. | no |
 | 12/13 10:00 | vm19-ugly-sweater | 15 The Flop Record | My sweater had 200 real stars and still lost to the boss | Sparkle or no? Tell me. | no |
+| 12/14 10:00 | vl19-rocket-boots | 2 Negative Command | Never wear rocket boots with zero brakes | Brakes or no brakes: Vera or Cleo? Tell me. | no |
