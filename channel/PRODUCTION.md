@@ -188,6 +188,13 @@ Read the style text only (`curl -sS https://raw.githubusercontent.com/lemomo-ai/
     - Void Mart 20 is *The Note* (third-clerk thread). It must stand alone: within the first 3 s, the screen or the first line re-states the premise (two employees, yet a third one exists). Title and cover wording must not repeat Void Mart 16's, but must show it is the same third-employee thread. The report names the hypothesis being tested in one line: "the subject: a store video or record reveals a secret about the staff".
     - Performance check: YouTube views count toward averages and the "안 터짐" verdict only for posts at least 5 days old; Instagram and TikTok stay at 48 h. In the report, mark YouTube numbers of posts under 5 days old as "미확정".
 
+17. **Reduced run plan, first-3-s change, Cleo caption box (review-session decision, not the owner's, 2026-12-12 10:55 KST):**
+   - Until the weekly reset (2026-12-17 11:00 KST), produce an episode only in the 12/13 03:41 run (12/16 slot) and the 12/15 03:41 run (12/17 slot); series order unchanged. The 12/18 slot is made in the 12/17 15:41 run; normal cadence resumes from then.
+   - Every other run in that window (all 15:41 runs from 12/12, and the 03:41 runs of 12/14, 12/16, 12/17): only the day-before check of the next day's post (post exists, no duplicate, file sha256 match) and one views table. No script, render or analysis; finish within 15 minutes.
+   - Target under 25 USD per episode. Render once; a final-check finding is fixed in that episode only if it is a wrong word or a hidden key moment, otherwise it goes into the next episode.
+   - From the next episode: within the first 3 s add one framing change or one prop movement (VM20 held one framing for 0-3.3 s).
+   - From the next Volt Labs episode: Cleo's caption box is as dark as Vera's (Cleo's purple caption was low-contrast over the light-purple building in VL19).
+
 ## 4. When something fails
 
 - No Metricool tools in the session: still make, check, commit and push; log `ready, not scheduled (no Metricool connector)` with the media URL; say so first in the final message.
