@@ -1121,6 +1121,30 @@
   "length_test": "current"
  },
  {
+  "folder": "vl20-death-satellite",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 20,
+  "lines": [
+   "I LAUNCHED",
+   "THE TOASTER?!"
+  ],
+  "hl": [
+   "TOASTER"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
+ },
+ {
   "folder": "vm20-the-note",
   "t": 0.5,
   "series": "vm",

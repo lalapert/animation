@@ -1,0 +1,82 @@
+{
+ "street_day": [
+  22.0,
+  "a quiet city street in the daytime: distant traffic, a car passing now and then, light wind, faraway footsteps, no voices, no music",
+  "copied from vl08-invisible"
+ ],
+ "sky_wind": [
+  8.0,
+  "steady strong wind rushing past a person flying fast high above a city, airy roar, loopable, no music, no voices",
+  "copied from vl19-rocket-boots"
+ ],
+ "ignite": [
+  1.2,
+  "a small whoosh of hair catching fire, a little crackling flame, cartoon, short",
+  "copied from vm02-exact-change"
+ ],
+ "rocket": [
+  4.0,
+  "a small homemade rocket motor igniting with a crackle and roaring steadily, close, no music",
+  "copied from vl11-doorbuster"
+ ],
+ "launch": [
+  0.8,
+  "a fast cartoon zip shooting upward, rising whistle and whoosh",
+  "copied from vm04-zero-g-mop"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vl18-clone-day"
+ ],
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl18-clone-day"
+ ],
+ "fizz": [
+  3.0,
+  "a tiny comet fizzing and spinning inside a glass jar: soft crackling sparkler hiss with a faint hum, loopable",
+  "copied from vm07-tip-jar"
+ ],
+ "puff": [
+  1.2,
+  "a small cartoon smoke puff, a soft poof with a little sputter",
+  "copied from vl06-lab-inspection"
+ ],
+ "swish": [
+  0.6,
+  "a mop swung hard through the air, a wet swish",
+  "copied from vm04-zero-g-mop"
+ ],
+ "slam": [
+  0.6,
+  "a hand slamming a big chunky plastic button on a desk, a heavy thunk and a click",
+  "copied from vl06-lab-inspection"
+ ],
+ "toaster_pop": [
+  1.0,
+  "a pop-up toaster springing up hard: a metallic spring twang and two slices of toast flying out, close, indoor, no music",
+  "copied from vl12-robo-cleo"
+ ],
+ "desk_bell": [
+  1.2,
+  "a hotel reception desk bell struck once: one bright metallic ding ringing out, close, quiet room, no music",
+  "copied from vl12-robo-cleo"
+ ],
+ "fall": [
+  1.0,
+  "a heavy object falling fast from above, descending cartoon whistle, short",
+  "copied from vm02-exact-change"
+ ],
+ "hum": [
+  3.0,
+  "a sci-fi ray cannon idling: a low warm electrical hum with a soft sparkle",
+  "copied from vl01-day-one"
+ ],
+ "plop": [
+  0.6,
+  "a flower head falling off and landing softly, a tiny cartoon plop",
+  "copied from vl05-the-monologue (\"flop\")"
+ ]
+}

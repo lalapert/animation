@@ -1,0 +1,159 @@
+{
+ "seed": 20,
+ "voice_db": 0,
+ "music_db": -10,
+ "duck_db": 12,
+ "tone_db": -50,
+ "hum_db": -61,
+ "plr_db": 11.0,
+ "min_margin_db": 8,
+ "pan": {
+  "VERA": -0.15,
+  "CLEO": 0.2
+ },
+ "spans": {
+  "yard1": {
+   "fx": "street_day",
+   "t0": 0,
+   "t1": "ORB0",
+   "db": -31,
+   "skip": 0.4,
+   "space": "dry",
+   "mute_tone": true
+  },
+  "yard2": {
+   "fx": "street_day",
+   "t0": 14.71,
+   "t1": "ORB2",
+   "db": -31,
+   "skip": 4.0,
+   "space": "dry",
+   "mute_tone": true
+  },
+  "yard3": {
+   "fx": "street_day",
+   "t0": "CATCH0",
+   "t1": "DUR",
+   "db": -31,
+   "skip": 9.0,
+   "space": "dry",
+   "mute_tone": true
+  }
+ },
+ "shots": {
+  "FALL": {
+   "wind": -27
+  }
+ },
+ "beds": {
+  "wind": {
+   "fx": "sky_wind",
+   "skip": 0.3,
+   "space": "dry",
+   "lp": 5000
+  }
+ },
+ "grains": {
+  "cloth": {
+   "len": 0.45,
+   "merge": 0.3,
+   "thr": 0.3
+  }
+ },
+ "foley": {
+  "fizz": {
+   "fx": "fizz",
+   "g": -24,
+   "space": "close",
+   "loop": true,
+   "fin": 0.002,
+   "fout": 0.2,
+   "duck": 5,
+   "lp": 5000
+  },
+  "cloth": {
+   "grain": "cloth",
+   "g": -22,
+   "space": "close",
+   "vary": 0.8
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -24,
+   "space": "street",
+   "align": true
+  },
+  "slam": {
+   "fx": "slam",
+   "g": -17,
+   "space": "close",
+   "align": true
+  },
+  "ignite": {
+   "fx": "ignite",
+   "g": -19,
+   "space": "street",
+   "align": true
+  },
+  "rocket": {
+   "fx": "rocket",
+   "g": -22,
+   "space": "street",
+   "align": true,
+   "dur": 1.4,
+   "fout": 0.4
+  },
+  "launch": {
+   "fx": "launch",
+   "g": -20,
+   "space": "street",
+   "align": true
+  },
+  "hum": {
+   "fx": "hum",
+   "g": -36,
+   "space": "street",
+   "loop": true,
+   "fin": 0.2,
+   "fout": 0.3,
+   "duck": 6,
+   "lp": 900
+  },
+  "puff": {
+   "fx": "puff",
+   "g": -20,
+   "space": "street",
+   "align": true
+  },
+  "swish": {
+   "fx": "swish",
+   "g": -26,
+   "space": "close",
+   "align": true
+  },
+  "desk_bell": {
+   "fx": "desk_bell",
+   "g": -18,
+   "space": "street",
+   "align": true
+  },
+  "toaster_pop": {
+   "fx": "toaster_pop",
+   "g": -17,
+   "space": "street",
+   "align": true
+  },
+  "fall": {
+   "fx": "fall",
+   "g": -22,
+   "space": "street",
+   "align": true
+  },
+  "plop": {
+   "fx": "plop",
+   "g": -17,
+   "space": "close",
+   "align": true
+  }
+ }
+}

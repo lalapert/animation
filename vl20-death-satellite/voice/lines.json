@@ -1,0 +1,111 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[manic, triumphant shouting] Behold my death satellite! Zero testing! Launch!",
+   "plain": "Behold my death satellite! Zero testing! Launch!",
+   "sub": "Behold my death satellite!\nZero testing! Launch!"
+  },
+  {
+   "id": "L2",
+   "who": "CLEO",
+   "text": "[deadpan, flat] Have you seen the toaster?",
+   "plain": "Have you seen the toaster?",
+   "sub": "Have you seen the toaster?"
+  },
+  {
+   "id": "L3",
+   "who": "VERA",
+   "text": "[dismissive, grand] Who needs toast? Soon I'll rule the world!",
+   "plain": "Who needs toast? Soon I'll rule the world!",
+   "sub": "Who needs toast?\nSoon I'll rule the world!"
+  },
+  {
+   "id": "L4",
+   "who": "VERA",
+   "text": "[excited, scheming] Satellite deployed! Arming the death ray!",
+   "plain": "Satellite deployed! Arming the death ray!",
+   "sub": "Satellite deployed!\nArming the death ray!"
+  },
+  {
+   "id": "L5",
+   "who": "VERA",
+   "text": "[confused, squinting] Why does my death ray have a crumb tray?",
+   "plain": "Why does my death ray have a crumb tray?",
+   "sub": "Why does my death ray\nhave a crumb tray?"
+  },
+  {
+   "id": "L6",
+   "who": "CLEO",
+   "text": "[deadpan, flat] That's the toaster.",
+   "plain": "That's the toaster.",
+   "sub": "That's the toaster."
+  },
+  {
+   "id": "L7",
+   "who": "VERA",
+   "text": "[horrified, shrieking] I launched the toaster?!",
+   "plain": "I launched the toaster?!",
+   "sub": "I launched the toaster?!"
+  },
+  {
+   "id": "L8",
+   "who": "CLEO",
+   "text": "[flat, a little annoyed] With my bread in it.",
+   "plain": "With my bread in it.",
+   "sub": "With my bread in it."
+  },
+  {
+   "id": "L9",
+   "who": "VERA",
+   "text": "[furious, shouting] Fine! Death ray... fire!",
+   "plain": "Fine! Death ray... fire!",
+   "sub": "Fine! Death ray... fire!"
+  },
+  {
+   "id": "L10",
+   "who": "CLEO",
+   "text": "[deadpan, quietly pleased] Perfect toast.",
+   "plain": "Perfect toast.",
+   "sub": "Perfect toast."
+  },
+  {
+   "id": "L11",
+   "who": "VERA",
+   "text": "[small, hopeful] ...Can I have one?",
+   "plain": "...Can I have one?",
+   "sub": "...Can I have one?"
+  },
+  {
+   "id": "L12",
+   "who": "CLEO",
+   "text": "[deadpan] Incoming.",
+   "plain": "Incoming.",
+   "sub": "Incoming."
+  }
+ ]
+}
