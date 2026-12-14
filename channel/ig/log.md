@@ -44,3 +44,4 @@
 | 12/14 10:00 | vl19-rocket-boots | 2 Negative Command | Never wear rocket boots with zero brakes | Brakes or no brakes: Vera or Cleo? Tell me. | no |
 | 12/15 10:00 | vm20-the-note | 16 The Verbatim Question | Only 2 of us work here, so who left me this note? | Pen pal or intruder? Tell me. | no |
 | 12/16 10:00 | vl20-death-satellite | 2 Negative Command | Never launch a death satellite with zero testing | Death ray or perfect toast: which one would you launch? Tell me. | no |
+| 12/17 10:00 | vm21-shift-swap | 2 Negative Command | Never swap shifts with the happy Rae from another universe | Happy Rae or our Rae? Tell me. | no |

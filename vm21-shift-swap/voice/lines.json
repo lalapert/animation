@@ -1,0 +1,155 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "SUNNY": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.08
+   },
+   "pitch": 1.0
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "SUNNY",
+   "text": "[bubbly, bursting with joy] Hi, Rae! I'm you, from another universe! Wanna swap shifts?",
+   "plain": "Hi, Rae! I'm you, from another universe! Wanna swap shifts?",
+   "sub": "Hi, Rae! I'm you, from another universe!\nWanna swap shifts?"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flatly] No.",
+   "plain": "No.",
+   "sub": "No.",
+   "noctx": true
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[gasps, starstruck] Two Raes?! And one of them is smiling!",
+   "plain": "Two Raes?! And one of them is smiling!",
+   "sub": "Two Raes?!\nAnd one of them is smiling!"
+  },
+  {
+   "id": "L4",
+   "who": "SUNNY",
+   "text": "[giggling, sing-song] In my universe, I love this job!",
+   "plain": "In my universe, I love this job!",
+   "sub": "In my universe, I love this job!"
+  },
+  {
+   "id": "L5",
+   "who": "RAE",
+   "text": "[deadpan] In mine, I have this job.",
+   "plain": "In mine, I have this job.",
+   "sub": "In mine, I have this job."
+  },
+  {
+   "id": "L6",
+   "who": "PIP",
+   "text": "[curious, gentle] Rae, were you ever like that?",
+   "plain": "Rae, were you ever like that?",
+   "sub": "Rae, were you ever like that?"
+  },
+  {
+   "id": "L7",
+   "who": "RAE",
+   "text": "[flatly] Week one. Then I met a customer.",
+   "plain": "Week one. Then I met a customer.",
+   "sub": "Week one.\nThen I met a customer."
+  },
+  {
+   "id": "L8",
+   "who": "MAGS",
+   "text": "[bright, chirpy salesman] I kept her photo! Frames are on sale!",
+   "plain": "I kept her photo! Frames are on sale!",
+   "sub": "I kept her photo!\nFrames are on sale!"
+  },
+  {
+   "id": "L9",
+   "who": "SUNNY",
+   "text": "[bubbly, fast] Ooh, coffee! I'll start your shift!",
+   "plain": "Ooh, coffee! I'll start your shift!",
+   "sub": "Ooh, coffee!\nI'll start your shift!"
+  },
+  {
+   "id": "L10",
+   "who": "SUNNY",
+   "text": "[suddenly flat, monotone, tired] ...Oh. I see.",
+   "plain": "...Oh. I see.",
+   "sub": "...Oh. I see.",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   }
+  },
+  {
+   "id": "L11",
+   "who": "SUNNY",
+   "text": "[snapping back to bubbly, panicked, fast] Never mind! Bye!",
+   "plain": "Never mind! Bye!",
+   "sub": "Never mind! Bye!"
+  },
+  {
+   "id": "L12",
+   "who": "PIP",
+   "text": "[stunned] What was in that coffee?",
+   "plain": "What was in that coffee?",
+   "sub": "What was in that coffee?"
+  },
+  {
+   "id": "L13",
+   "who": "RAE",
+   "text": "[deadpan] Experience.",
+   "plain": "Experience.",
+   "sub": "Experience."
+  },
+  {
+   "id": "L14",
+   "who": "RAE",
+   "text": "[flatly] No.",
+   "plain": "No.",
+   "sub": "No.",
+   "noctx": true
+  }
+ ]
+}
