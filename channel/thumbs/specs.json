@@ -1191,5 +1191,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vl21-rent-is-due",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 21,
+  "lines": [
+   "BOW",
+   "TO ME!"
+  ],
+  "hl": [
+   "BOW"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

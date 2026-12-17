@@ -1,0 +1,142 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  },
+  "LANDLORD": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "name": "Bill (stock)",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[excited, scheming whisper-shout] Rent is due. So I built hypno goggles!",
+   "plain": "Rent is due. So I built hypno goggles!",
+   "sub": "Rent is due.\nSo I built hypno goggles!"
+  },
+  {
+   "id": "L2",
+   "who": "CLEO",
+   "text": "[deadpan, flat] Or we could just pay it.",
+   "plain": "Or we could just pay it.",
+   "sub": "Or we could just pay it."
+  },
+  {
+   "id": "L3",
+   "who": "VERA",
+   "text": "[scoffing, grand] Pay? Like a peasant?",
+   "plain": "Pay? Like a peasant?",
+   "sub": "Pay? Like a peasant?"
+  },
+  {
+   "id": "L4",
+   "who": "LANDLORD",
+   "text": "[gruff, suspicious] Rent's due Friday. What's with the goggles?",
+   "plain": "Rent's due Friday. What's with the goggles?",
+   "sub": "Rent's due Friday.\nWhat's with the goggles?"
+  },
+  {
+   "id": "L5",
+   "who": "VERA",
+   "text": "[slow, spooky hypnotist voice] Look deep into my goggles...",
+   "plain": "Look deep into my goggles...",
+   "sub": "Look deep\ninto my goggles..."
+  },
+  {
+   "id": "L6",
+   "who": "VERA",
+   "text": "[spooky, commanding] You will forget all the rent we owe!",
+   "plain": "You will forget all the rent we owe!",
+   "sub": "You will forget\nall the rent we owe!"
+  },
+  {
+   "id": "L7",
+   "who": "LANDLORD",
+   "text": "[monotone, dazed, slow] I forget... all the rent you owe.",
+   "plain": "I forget... all the rent you owe.",
+   "sub": "I forget...\nall the rent you owe."
+  },
+  {
+   "id": "L8",
+   "who": "VERA",
+   "text": "[giddy whisper] It works!",
+   "plain": "It works!",
+   "sub": "It works!"
+  },
+  {
+   "id": "L9",
+   "who": "CLEO",
+   "text": "[deadpan, quick] Also, fix the hot water.",
+   "plain": "Also, fix the hot water.",
+   "sub": "Also, fix the hot water."
+  },
+  {
+   "id": "L10",
+   "who": "LANDLORD",
+   "text": "[monotone, dazed] I fix... the hot water.",
+   "plain": "I fix... the hot water.",
+   "sub": "I fix... the hot water."
+  },
+  {
+   "id": "L11",
+   "who": "VERA",
+   "text": "[greedy, grand] And bow to Queen Vera!",
+   "plain": "And bow to Queen Vera!",
+   "sub": "And bow to Queen Vera!"
+  },
+  {
+   "id": "L12",
+   "who": "LANDLORD",
+   "text": "[snapping awake, gruff] Queen who? Rent. Friday.",
+   "plain": "Queen who? Rent. Friday.",
+   "sub": "Queen who?\nRent. Friday."
+  },
+  {
+   "id": "L13",
+   "who": "VERA",
+   "text": "[small, hopeful] Just this month?",
+   "plain": "Just this month?",
+   "sub": "Just this month?"
+  },
+  {
+   "id": "L14",
+   "who": "LANDLORD",
+   "text": "[puzzled, gruff] What else would you owe?",
+   "plain": "What else would you owe?",
+   "sub": "What else would you owe?"
+  },
+  {
+   "id": "L15",
+   "who": "CLEO",
+   "text": "[deadpan] Nothing at all.",
+   "plain": "Nothing at all.",
+   "sub": "Nothing at all."
+  }
+ ]
+}

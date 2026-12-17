@@ -1,0 +1,89 @@
+{
+ "knock": [
+  1.2,
+  "three polite knocks on a wooden door",
+  "copied from vm20-the-note"
+ ],
+ "door_open": [
+  1.2,
+  "a heavy basement door unlatched and swung open: a metal latch click and a short low creak, indoors, no voices",
+  "copied from vl06-lab-inspection (the aisle 7 door on the tape)"
+ ],
+ "chalk": [
+  1.2,
+  "chalk drawing a big circle on a chalkboard, one continuous scrape",
+  "copied from vl01-day-one"
+ ],
+ "whir": [
+  3.0,
+  "an old electric weather machine winding up: a motor whirr rising in pitch, rattling metal panels, a needle gauge buzzing, outdoors, no music, no voices",
+  "copied from vl14-doomsday-weather"
+ ],
+ "powerdown": [
+  1.5,
+  "an electronic machine powering down: a falling whine and an old screen switching off, cartoon",
+  "copied from vl12-robo-cleo (the store's lights go down)"
+ ],
+ "zap": [
+  2.0,
+  "a huge cartoon sci-fi ray blast: a deep electric boom with a sparkly magical shimmer, short tail",
+  "copied from vl03-help-wanted"
+ ],
+ "puff": [
+  1.2,
+  "a small cartoon smoke puff, a soft poof with a little sputter",
+  "copied from vl06-lab-inspection"
+ ],
+ "swish": [
+  0.6,
+  "a mop swung hard through the air, a wet swish",
+  "copied from vm04-zero-g-mop"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17, vm18 (the star flies, the ornament wipes) (reused from vm19-ugly-sweater)"
+ ],
+ "lab_hum": [
+  10.0,
+  "a basement laboratory ambience: soft electrical hum, gentle bubbling beakers, an old pipe ticking, loopable, no voices, no music",
+  "copied from vl06-lab-inspection"
+ ],
+ "boing": [
+  0.6,
+  "a tiny cartoon jelly creature hopping: a soft wobbly boing, short",
+  "copied from vm21-shift-swap"
+ ],
+ "hum": [
+  3.0,
+  "a sci-fi ray cannon idling: a low warm electrical hum with a soft sparkle",
+  "copied from vl01-day-one"
+ ],
+ "stairwell": [
+  20.0,
+  "the quiet stairwell of an old apartment building in the evening: faint distant TV through a wall, a radiator ticking, soft room tone, no voices, no music, loopable"
+ ],
+ "eraser": [
+  1.2,
+  "a felt chalkboard eraser wiping a blackboard in three quick firm strokes, close, dry"
+ ],
+ "hypno": [
+  2.5,
+  "a wobbly cartoon hypnosis sound: a slow wavering theremin-like warble spiralling, eerie and silly, no voices"
+ ],
+ "fizz": [
+  3.0,
+  "a tiny comet fizzing and spinning inside a glass jar: soft crackling sparkler hiss with a faint hum, loopable",
+  "copied from vl20-death-satellite"
+ ],
+ "door_shut": [
+  2.0,
+  "a light stockroom door slowly swinging shut by itself: a long thin hinge creak, then a soft latch click, quiet store, no music",
+  "copied from vm12-restock (stock_door)"
+ ],
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl18-clone-day"
+ ]
+}
