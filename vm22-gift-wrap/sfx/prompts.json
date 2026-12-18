@@ -1,0 +1,77 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm16-security-footage via vm17 (room tone) (reused from vm19-ugly-sweater)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17, vm18 (the star flies, the ornament wipes) (reused from vm19-ugly-sweater)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm16-security-footage via vm17, vm18 (the sweater stars twinkle) (reused from vm19-ugly-sweater)"
+ ],
+ "page": [
+  0.5,
+  "a single sheet of stiff paper picked up and held out: one crisp paper rustle, close, quiet room, no music",
+  "reused from vm08-lost-and-found"
+ ],
+ "catch": [
+  0.8,
+  "small hands softly catching a dry leaf, tiny papery crinkle",
+  "copied from the-last-leaf (reused from vl19-rocket-boots)"
+ ],
+ "mags_servo": [
+  1.0,
+  "a small ceiling-mounted robot camera turning on its mount: one short soft electric servo motor whir, close, quiet shop, no music",
+  "reused from vm06-employee-of-the-month"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift (via vm15) (reused from vm16-security-footage)"
+ ],
+ "teleport": [
+  1.6,
+  "an old phone booth teleporter firing: a crackling electric zap that rises fast, a bright buzzing surge, then one sharp pop, no music, no voice",
+  "reused from vl18-clone-day (generated for vl16-3-am-run)"
+ ],
+ "holo": [
+  0.8,
+  "a futuristic hologram display popping up, a bright digital shimmer",
+  "reused from vm14-best-before (generated for vm05-dennis)"
+ ],
+ "space_swoosh": [
+  2.5,
+  "deep cosmic whoosh with a low shimmering swirl, sci-fi space ambience rushing forward, cinematic",
+  "reused from vm07-tip-jar (generated for vm01-first-shift)"
+ ],
+ "gulp": [
+  0.6,
+  "a man's nervous loud cartoon gulp",
+  "reused from vl06-lab-inspection (generated for vl04-laser-pointer)"
+ ],
+ "suck": [
+  1.5,
+  "a cartoon vacuum suction: a rising airy whoosh being sucked into a small hole, ending in a soft pop, no music, no voices",
+  "generated for vm22-gift-wrap (the black hole pulls)"
+ ],
+ "thud": [
+  0.8,
+  "an empty cardboard box dropped hard onto a wooden shop counter: one hollow cardboard thud, close, no music",
+  "generated for vm22-gift-wrap (the box lands over the hole)"
+ ],
+ "crumple": [
+  0.8,
+  "an empty cardboard box crushed quickly by hand: a short crunchy cardboard crumple, close, no music",
+  "generated for vm22-gift-wrap (the box crumples into a cube)"
+ ],
+ "rip": [
+  0.8,
+  "a cardboard sign ripped off a wall: tape tearing and a quick paper rip, close, no music",
+  "generated for vm22-gift-wrap (the incident sign tears off the wall)"
+ ]
+}

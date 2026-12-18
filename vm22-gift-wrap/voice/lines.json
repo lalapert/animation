@@ -1,0 +1,141 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "DENNIS": {
+   "voice_id": "4vRkwG6IFLYddvxhEKmU",
+   "name": "VM Dennis",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "DENNIS",
+   "text": "[cheerful, polite] Hi! Can you gift-wrap a black hole? It's for my ex.",
+   "plain": "Hi! Can you gift-wrap a black hole? It's for my ex.",
+   "sub": "Hi! Can you gift-wrap a black hole?\nIt's for my ex."
+  },
+  {
+   "id": "L2",
+   "who": "PIP",
+   "text": "[gasps, thrilled] Ooh! I've never wrapped a black hole!",
+   "plain": "Ooh! I've never wrapped a black hole!",
+   "sub": "Ooh! I've never wrapped a black hole!"
+  },
+  {
+   "id": "L3",
+   "who": "RAE",
+   "text": "[flatly] Nobody has. They're all in there.",
+   "plain": "Nobody has. They're all in there.",
+   "sub": "Nobody has.\nThey're all in there."
+  },
+  {
+   "id": "L4",
+   "who": "PIP",
+   "text": "[determined, chipper] Okay! More paper!",
+   "plain": "Okay! More paper!",
+   "sub": "Okay! More paper!"
+  },
+  {
+   "id": "L5",
+   "who": "MAGS",
+   "text": "[bright, chirpy salesman] Premium paper, nine ninety-nine! It also disappears!",
+   "plain": "Premium paper, nine ninety-nine! It also disappears!",
+   "sub": "Premium paper, nine ninety-nine!\nIt also disappears!",
+   "asr": "Premium paper, 9.99. It also disappears."
+  },
+  {
+   "id": "L6",
+   "who": "PIP",
+   "text": "[sweet, curious] Aw. Does he like space?",
+   "plain": "Aw. Does he like space?",
+   "sub": "Aw. Does he like space?"
+  },
+  {
+   "id": "L7",
+   "who": "DENNIS",
+   "text": "[sweetly, a little too sweet] He said he needed space.",
+   "plain": "He said he needed space.",
+   "sub": "He said he needed space."
+  },
+  {
+   "id": "L8",
+   "who": "RAE",
+   "text": "[deadpan] Respect.",
+   "plain": "Respect.",
+   "sub": "Respect."
+  },
+  {
+   "id": "L9",
+   "who": "PIP",
+   "text": "[yelping, panicked] Rae! It's pulling me in!",
+   "plain": "Rae! It's pulling me in!",
+   "sub": "Rae! It's pulling me in!",
+   "asr": "Ray, it's pulling me in."
+  },
+  {
+   "id": "L10",
+   "who": "RAE",
+   "text": "[bored] Use a box.",
+   "plain": "Use a box.",
+   "sub": "Use a box."
+  },
+  {
+   "id": "L11",
+   "who": "PIP",
+   "text": "[triumphant] Ta-da! Free gift wrap!",
+   "plain": "Ta-da! Free gift wrap!",
+   "sub": "Ta-da! Free gift wrap!"
+  },
+  {
+   "id": "L12",
+   "who": "DENNIS",
+   "text": "[delighted] He's gonna love it!",
+   "plain": "He's gonna love it!",
+   "sub": "He's gonna love it!"
+  },
+  {
+   "id": "L13",
+   "who": "RAE",
+   "text": "[deadpan] Briefly.",
+   "plain": "Briefly.",
+   "sub": "Briefly."
+  }
+ ]
+}

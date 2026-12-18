@@ -46,3 +46,4 @@
 | 12/16 10:00 | vl20-death-satellite | 2 Negative Command | Never launch a death satellite with zero testing | Death ray or perfect toast: which one would you launch? Tell me. | no |
 | 12/17 10:00 | vm21-shift-swap | 2 Negative Command | Never swap shifts with the happy Rae from another universe | Happy Rae or our Rae? Tell me. | no |
 | 12/18 10:00 | vl21-rent-is-due | 2 Negative Command | Never hypnotize your landlord when rent is due | Hypno goggles or just pay the rent: which would you try? Tell me. | no |
+| 12/19 10:00 | vm22-gift-wrap | 2 Negative Command | Never gift-wrap a black hole for your ex | Black hole for your ex: sweet gift or pure revenge? Tell me. | no |
