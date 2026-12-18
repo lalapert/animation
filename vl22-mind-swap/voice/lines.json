@@ -1,0 +1,126 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[excited, loud] Mind swap helmets! Let's trade brains!",
+   "plain": "Mind swap helmets! Let's trade brains!",
+   "sub": "Mind swap helmets!\nLet's trade brains!"
+  },
+  {
+   "id": "L2",
+   "who": "CLEO",
+   "text": "[deadpan, flat] Hard pass.",
+   "plain": "Hard pass.",
+   "sub": "Hard pass."
+  },
+  {
+   "id": "L3",
+   "who": "VERA",
+   "text": "[sly, sing-song, teasing] Okay. Just don't press the big red button.",
+   "plain": "Okay. Just don't press the big red button.",
+   "sub": "Okay. Just don't press\nthe big red button."
+  },
+  {
+   "id": "L4",
+   "who": "CLEO",
+   "text": "[completely flat monotone, trying to sound thrilled] It worked. Yay.",
+   "plain": "It worked. Yay.",
+   "sub": "It worked. Yay."
+  },
+  {
+   "id": "L5",
+   "who": "CLEO",
+   "text": "[flat, puzzled] Why do I sound so bored?",
+   "plain": "Why do I sound so bored?",
+   "sub": "Why do I sound\nso bored?"
+  },
+  {
+   "id": "L6",
+   "who": "VERA",
+   "text": "[shouting at full volume, bored and flat] That's my voice. You're welcome.",
+   "plain": "That's my voice. You're welcome.",
+   "sub": "That's my voice.\nYou're welcome."
+  },
+  {
+   "id": "L7",
+   "who": "CLEO",
+   "text": "[flat monotone, trying hard to yell] This is me screaming.",
+   "plain": "This is me screaming.",
+   "sub": "This is me\nscreaming."
+  },
+  {
+   "id": "L8",
+   "who": "VERA",
+   "text": "[shouting very loudly, deadpan] I'm whispering.",
+   "plain": "I'm whispering.",
+   "sub": "I'm whispering."
+  },
+  {
+   "id": "L9",
+   "who": "CLEO",
+   "text": "[flat, slow, one syllable at a time] Mwah. Ha. Ha.",
+   "plain": "Mwah. Ha. Ha.",
+   "sub": "Mwah. Ha. Ha.",
+   "asr": "Mwah. Ha. Ha."
+  },
+  {
+   "id": "L10",
+   "who": "VERA",
+   "text": "[shouting, flat] Terrifying. Also, your back hurts.",
+   "plain": "Terrifying. Also, your back hurts.",
+   "sub": "Terrifying.\nAlso, your back hurts."
+  },
+  {
+   "id": "L11",
+   "who": "CLEO",
+   "text": "[flat, urgent] Swap us back. Now.",
+   "plain": "Swap us back. Now.",
+   "sub": "Swap us back.\nNow."
+  },
+  {
+   "id": "L12",
+   "who": "VERA",
+   "text": "[relieved, triumphant, loud] Yes! My body! My voice!",
+   "plain": "Yes! My body! My voice!",
+   "sub": "Yes! My body!\nMy voice!"
+  },
+  {
+   "id": "L13",
+   "who": "VERA",
+   "text": "[horrified] My hair is purple! Swap it back!",
+   "plain": "My hair is purple! Swap it back!",
+   "sub": "My hair is purple!\nSwap it back!"
+  },
+  {
+   "id": "L14",
+   "who": "CLEO",
+   "text": "[deadpan, a little pleased] Hard pass.",
+   "plain": "Hard pass.",
+   "sub": "Hard pass."
+  }
+ ]
+}

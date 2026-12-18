@@ -1,0 +1,67 @@
+{
+ "blip": [
+  0.5,
+  "a short friendly electronic computer blip",
+  "copied from vl15-drone-army (via vl17-giant-robot)"
+ ],
+ "boing": [
+  0.6,
+  "a tiny cartoon jelly creature hopping: a soft wobbly boing, short",
+  "copied from vm21-shift-swap"
+ ],
+ "clank": [
+  0.6,
+  "a small tin toy robot stopping: a light metallic clank",
+  "copied from sr04-toy-garden (via vl12-robo-cleo) (via vl16-3-am-run)"
+ ],
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl18-clone-day"
+ ],
+ "fizz": [
+  3.0,
+  "a tiny comet fizzing and spinning inside a glass jar: soft crackling sparkler hiss with a faint hum, loopable",
+  "copied from vl20-death-satellite"
+ ],
+ "flop": [
+  0.8,
+  "a person flopping face down onto a wooden shop counter: one soft heavy body thump with a small rattle of things on the counter, close, no voice",
+  "copied from vl16-3-am-run"
+ ],
+ "lab_hum": [
+  10.0,
+  "a basement laboratory ambience: soft electrical hum, gentle bubbling beakers, an old pipe ticking, loopable, no voices, no music",
+  "copied from vl06-lab-inspection"
+ ],
+ "puff": [
+  1.2,
+  "a small cartoon smoke puff, a soft poof with a little sputter",
+  "copied from vl06-lab-inspection"
+ ],
+ "servo": [
+  0.8,
+  "a mechanical arm gauntlet powering on: a short servo whir and two clicks",
+  "copied from vl04-laser-pointer (via vl17-giant-robot)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm17-inventory-night (via vl17-giant-robot)"
+ ],
+ "teleport": [
+  1.6,
+  "an old phone booth teleporter firing: a crackling electric zap that rises fast, a bright buzzing surge, then one sharp pop, no music, no voice",
+  "copied from vl16-3-am-run"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17, vm18 (the star flies, the ornament wipes) (reused from vm19-ugly-sweater)"
+ ],
+ "zap": [
+  2.0,
+  "a huge cartoon sci-fi ray blast: a deep electric boom with a sparkly magical shimmer, short tail",
+  "copied from vl03-help-wanted"
+ ]
+}

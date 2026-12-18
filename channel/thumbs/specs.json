@@ -1239,5 +1239,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vl22-mind-swap",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 22,
+  "lines": [
+   "MY HAIR'S",
+   "PURPLE?!"
+  ],
+  "hl": [
+   "PURPLE"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

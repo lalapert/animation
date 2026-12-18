@@ -1,0 +1,114 @@
+{
+ "seed": 22,
+ "voice_db": 0,
+ "music_db": -10,
+ "duck_db": 12,
+ "tone_db": -50,
+ "hum_db": -61,
+ "plr_db": 11.0,
+ "min_margin_db": 8,
+ "pan": {
+  "VERA": -0.15,
+  "CLEO": 0.2
+ },
+ "spans": {
+  "lab": {
+   "fx": "lab_hum",
+   "t0": 0,
+   "t1": "DUR",
+   "db": -36,
+   "skip": 1.0,
+   "space": "dry"
+  }
+ },
+ "shots": {},
+ "beds": {},
+ "grains": {
+  "cloth": {
+   "len": 0.45,
+   "merge": 0.3,
+   "thr": 0.3
+  }
+ },
+ "foley": {
+  "cloth": {
+   "grain": "cloth",
+   "g": -22,
+   "space": "close",
+   "vary": 0.8
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -25,
+   "space": "lab",
+   "align": true
+  },
+  "fizz": {
+   "fx": "fizz",
+   "g": -24,
+   "space": "close",
+   "loop": true,
+   "fin": 0.05,
+   "fout": 0.1,
+   "duck": 5,
+   "lp": 6000
+  },
+  "zap": {
+   "fx": "zap",
+   "g": -26,
+   "space": "close",
+   "align": true,
+   "lp": 2500,
+   "dur": 0.6,
+   "fout": 0.25
+  },
+  "puff": {
+   "fx": "puff",
+   "g": -19,
+   "space": "close",
+   "align": true
+  },
+  "boing": {
+   "fx": "boing",
+   "g": -23,
+   "space": "close",
+   "align": true
+  },
+  "clank": {
+   "fx": "clank",
+   "g": -22,
+   "space": "lab",
+   "align": true
+  },
+  "flop": {
+   "fx": "flop",
+   "g": -19,
+   "space": "close",
+   "align": true
+  },
+  "blip": {
+   "fx": "blip",
+   "g": -22,
+   "space": "close",
+   "align": true
+  },
+  "servo": {
+   "fx": "servo",
+   "g": -23,
+   "space": "lab",
+   "align": true
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -27,
+   "space": "lab",
+   "align": true
+  },
+  "teleport": {
+   "fx": "teleport",
+   "g": -20,
+   "space": "lab",
+   "align": true
+  }
+ }
+}
