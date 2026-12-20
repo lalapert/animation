@@ -1,0 +1,97 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "copied from vm16-security-footage via vm17 (room tone) (reused from vm19-ugly-sweater)"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vm16-security-footage via vm17, vm18 (the star flies, the ornament wipes) (reused from vm19-ugly-sweater)"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vm16-security-footage via vm17, vm18 (the sweater stars twinkle) (reused from vm19-ugly-sweater)"
+ ],
+ "page": [
+  0.5,
+  "a single sheet of stiff paper picked up and held out: one crisp paper rustle, close, quiet room, no music",
+  "reused from vm08-lost-and-found"
+ ],
+ "catch": [
+  0.8,
+  "small hands softly catching a dry leaf, tiny papery crinkle",
+  "copied from the-last-leaf (reused from vl19-rocket-boots)"
+ ],
+ "mags_servo": [
+  1.0,
+  "a small ceiling-mounted robot camera turning on its mount: one short soft electric servo motor whir, close, quiet shop, no music",
+  "reused from vm06-employee-of-the-month"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "copied from vm01-first-shift (via vm15) (reused from vm16-security-footage)"
+ ],
+ "holo": [
+  0.8,
+  "a futuristic hologram display popping up, a bright digital shimmer",
+  "reused from vm14-best-before (generated for vm05-dennis)"
+ ],
+ "gulp": [
+  0.6,
+  "a man's nervous loud cartoon gulp",
+  "reused from vl06-lab-inspection (generated for vl04-laser-pointer)"
+ ],
+ "thud": [
+  0.8,
+  "an empty cardboard box dropped hard onto a wooden shop counter: one hollow cardboard thud, close, no music",
+  "generated for vm22-gift-wrap (the box lands over the hole)"
+ ],
+ "jar_down": [
+  0.6,
+  "a glass jar set down firmly on a wooden shop counter: one solid glassy thunk with a small rattle of coins inside, close, no music",
+  "reused from vm07-tip-jar"
+ ],
+ "jar": [
+  0.9,
+  "a small glowing object dropping into an empty glass jar: a clear glass clink and a little rattle",
+  "reused from vm07-tip-jar"
+ ],
+ "stamp": [
+  0.6,
+  "a rubber stamp slammed onto a clipboard, a firm thump",
+  "reused from vl06-lab-inspection"
+ ],
+ "desk_bell": [
+  1.2,
+  "a hotel reception desk bell struck once: one bright metallic ding ringing out, close, quiet room, no music",
+  "reused from vl12-robo-cleo"
+ ],
+ "rain": [
+  8.0,
+  "gentle steady rain tapping on a window pane, heard from inside a quiet room, soft patter, no thunder, no music",
+  "reused from a-year-on-the-sill"
+ ],
+ "sizzle": [
+  1.5,
+  "a tiny star slamming onto a counter: a bright electric zap and a hot sizzling crackle, short",
+  "reused from vm02-exact-change"
+ ],
+ "tooth": [
+  0.6,
+  "a cartoon tooth being yanked out: one quick comedic cork pop",
+  "reused from vm07-tip-jar"
+ ],
+ "suck": [
+  1.5,
+  "a cartoon vacuum suction: a rising airy whoosh being sucked into a small hole, ending in a soft pop, no music, no voices",
+  "reused from vm22-gift-wrap"
+ ],
+ "alarm_ring": [
+  1.6,
+  "two small wind-up twin bell alarm clocks ringing at once inside glass jars: a muffled frantic metallic bell rattle, close, quiet shop, no music, no voices",
+  "generated for vm23-returns (the MONDAY jars)"
+ ]
+}

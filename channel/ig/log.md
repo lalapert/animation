@@ -48,3 +48,4 @@
 | 12/18 10:00 | vl21-rent-is-due | 2 Negative Command | Never hypnotize your landlord when rent is due | Hypno goggles or just pay the rent: which would you try? Tell me. | no |
 | 12/19 10:00 | vm22-gift-wrap | 2 Negative Command | Never gift-wrap a black hole for your ex | Black hole for your ex: sweet gift or pure revenge? Tell me. | no |
 | 12/20 10:00 | vl22-mind-swap | 2 Negative Command | Never swap brains with your deadpan assistant for 20 seconds | Swap brains with your coworker for a day, or stay put? Tell me. | no |
+| 12/21 10:00 | vm23-returns | 2 Negative Command | Never return a Tuesday you bought yesterday | Worse day of the week: Monday or Tuesday? Tell me. | no |

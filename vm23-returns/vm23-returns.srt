@@ -1,0 +1,57 @@
+1
+00:00:00,020 --> 00:00:03,927
+I want to return this Tuesday.
+I bought it yesterday.
+
+2
+00:00:04,580 --> 00:00:07,780
+Ooh, a whole Tuesday!
+What's wrong with it?
+
+3
+00:00:07,820 --> 00:00:11,640
+It rained all day.
+And my boss was in it.
+
+4
+00:00:11,680 --> 00:00:13,169
+Receipt?
+
+5
+00:00:13,390 --> 00:00:15,372
+This is dated tomorrow.
+
+6
+00:00:15,660 --> 00:00:18,010
+Yeah.
+I haven't bought it yet.
+
+7
+00:00:18,050 --> 00:00:21,127
+No problem! Store credit,
+valid yesterday!
+
+8
+00:00:21,167 --> 00:00:22,998
+Let me check the condition!
+
+9
+00:00:24,797 --> 00:00:26,707
+It's doing it again.
+
+10
+00:00:26,747 --> 00:00:28,888
+Exchanges only.
+
+11
+00:00:29,867 --> 00:00:32,638
+How about a Friday?
+It's sparkly!
+
+12
+00:00:32,687 --> 00:00:34,516
+Yes! How much?
+
+13
+00:00:34,747 --> 00:00:36,574
+Two Mondays.

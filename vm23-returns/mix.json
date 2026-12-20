@@ -1,0 +1,123 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "page": {
+   "fx": "page",
+   "g": -29,
+   "align": true
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -29,
+   "align": true
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  },
+  "mags_servo": {
+   "fx": "mags_servo",
+   "g": -30,
+   "align": true,
+   "fout": 0.15
+  },
+  "sip": {
+   "fx": "sip",
+   "g": -27,
+   "align": true,
+   "dur": 0.75,
+   "tail": 0.15
+  },
+  "catch": {
+   "fx": "catch",
+   "g": -28,
+   "align": true
+  },
+  "holo": {
+   "fx": "holo",
+   "g": -31,
+   "align": true
+  },
+  "gulp": {
+   "fx": "gulp",
+   "g": -29,
+   "align": true
+  },
+  "suck": {
+   "fx": "suck",
+   "g": -30,
+   "align": false,
+   "dur": 1.4,
+   "fout": 0.3
+  },
+  "thud": {
+   "fx": "thud",
+   "g": -27,
+   "align": true
+  },
+  "jar_down": {
+   "fx": "jar_down",
+   "g": -26,
+   "align": true
+  },
+  "jar": {
+   "fx": "jar",
+   "g": -29,
+   "align": true
+  },
+  "stamp": {
+   "fx": "stamp",
+   "g": -29,
+   "align": true
+  },
+  "desk_bell": {
+   "fx": "desk_bell",
+   "g": -30,
+   "align": true
+  },
+  "rain": {
+   "fx": "rain",
+   "g": -33,
+   "align": false,
+   "dur": 2.5,
+   "fout": 0.4
+  },
+  "sizzle": {
+   "fx": "sizzle",
+   "g": -31,
+   "align": true,
+   "dur": 0.8,
+   "fout": 0.2
+  },
+  "tooth": {
+   "fx": "tooth",
+   "g": -28,
+   "align": true
+  },
+  "alarm_ring": {
+   "fx": "alarm_ring",
+   "g": -29,
+   "align": true,
+   "dur": 1.6,
+   "fout": 0.3
+  }
+ }
+}

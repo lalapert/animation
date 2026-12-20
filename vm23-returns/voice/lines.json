@@ -1,0 +1,143 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "CUST": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "name": "Brian",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "CUST",
+   "text": "[exhausted, fed up] I want to return this Tuesday. I bought it yesterday.",
+   "plain": "I want to return this Tuesday. I bought it yesterday.",
+   "sub": "I want to return this Tuesday.\nI bought it yesterday."
+  },
+  {
+   "id": "L2",
+   "who": "PIP",
+   "text": "[gasps, delighted] Ooh, a whole Tuesday! What's wrong with it?",
+   "plain": "Ooh, a whole Tuesday! What's wrong with it?",
+   "sub": "Ooh, a whole Tuesday!\nWhat's wrong with it?"
+  },
+  {
+   "id": "L3",
+   "who": "CUST",
+   "text": "[bitter, tired] It rained all day. And my boss was in it.",
+   "plain": "It rained all day. And my boss was in it.",
+   "sub": "It rained all day.\nAnd my boss was in it."
+  },
+  {
+   "id": "L4",
+   "who": "RAE",
+   "text": "[flatly] Receipt?",
+   "plain": "Receipt?",
+   "sub": "Receipt?",
+   "noctx": true
+  },
+  {
+   "id": "L5",
+   "who": "RAE",
+   "text": "[deadpan, unimpressed] This is dated tomorrow.",
+   "plain": "This is dated tomorrow.",
+   "sub": "This is dated tomorrow."
+  },
+  {
+   "id": "L6",
+   "who": "CUST",
+   "text": "[matter-of-fact, weary] Yeah. I haven't bought it yet.",
+   "plain": "Yeah. I haven't bought it yet.",
+   "sub": "Yeah.\nI haven't bought it yet."
+  },
+  {
+   "id": "L7",
+   "who": "MAGS",
+   "text": "[bright, chirpy salesman] No problem! Store credit, valid yesterday!",
+   "plain": "No problem! Store credit, valid yesterday!",
+   "sub": "No problem! Store credit,\nvalid yesterday!"
+  },
+  {
+   "id": "L8",
+   "who": "PIP",
+   "text": "[chipper, eager] Let me check the condition!",
+   "plain": "Let me check the condition!",
+   "sub": "Let me check the condition!"
+  },
+  {
+   "id": "L9",
+   "who": "CUST",
+   "text": "[defeated, flat] It's doing it again.",
+   "plain": "It's doing it again.",
+   "sub": "It's doing it again.",
+   "noctx": true
+  },
+  {
+   "id": "L10",
+   "who": "RAE",
+   "text": "[bored] Exchanges only.",
+   "plain": "Exchanges only.",
+   "sub": "Exchanges only.",
+   "noctx": true
+  },
+  {
+   "id": "L11",
+   "who": "PIP",
+   "text": "[excited, salesy] How about a Friday? It's sparkly!",
+   "plain": "How about a Friday? It's sparkly!",
+   "sub": "How about a Friday?\nIt's sparkly!"
+  },
+  {
+   "id": "L12",
+   "who": "CUST",
+   "text": "[hopeful, delighted] Yes! How much?",
+   "plain": "Yes! How much?",
+   "sub": "Yes! How much?"
+  },
+  {
+   "id": "L13",
+   "who": "RAE",
+   "text": "[deadpan] Two Mondays.",
+   "plain": "Two Mondays.",
+   "sub": "Two Mondays.",
+   "noctx": true
+  }
+ ]
+}
