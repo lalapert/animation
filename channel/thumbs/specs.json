@@ -1287,5 +1287,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vl23-on-the-news",
+  "t": 0.5,
+  "series": "vl",
+  "ep": 23,
+  "lines": [
+   "I'M",
+   "TINY?!"
+  ],
+  "hl": [
+   "TINY"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]

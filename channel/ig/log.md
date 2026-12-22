@@ -49,3 +49,4 @@
 | 12/19 10:00 | vm22-gift-wrap | 2 Negative Command | Never gift-wrap a black hole for your ex | Black hole for your ex: sweet gift or pure revenge? Tell me. | no |
 | 12/20 10:00 | vl22-mind-swap | 2 Negative Command | Never swap brains with your deadpan assistant for 20 seconds | Swap brains with your coworker for a day, or stay put? Tell me. | no |
 | 12/21 10:00 | vm23-returns | 2 Negative Command | Never return a Tuesday you bought yesterday | Worse day of the week: Monday or Tuesday? Tell me. | no |
+| 12/23 10:00 | vl23-on-the-news | 17 Head To Head | She Hacked the News to Beat Sterling Bright | Vera or Sterling Bright: who wins the news? Tell me. | no |

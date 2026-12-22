@@ -1,0 +1,135 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "VERA": {
+   "voice_id": "buRySvQEB2e8Dcglym6i",
+   "name": "LAB Vera Volt",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.7,
+    "speed": 1.0
+   }
+  },
+  "CLEO": {
+   "voice_id": "biUhGlVm4NoNe58piPit",
+   "name": "LAB Cleo",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "speed": 0.92
+   }
+  },
+  "BRIGHT": {
+   "voice_id": "g5QiE8eJceeEcuPGC2IM",
+   "name": "LAB Sterling Bright",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "VERA",
+   "text": "[excited, loud] Antenna hacked! Tonight, I'm on the news!",
+   "plain": "Antenna hacked! Tonight, I'm on the news!",
+   "sub": "Antenna hacked!\nTonight, I'm on the news!"
+  },
+  {
+   "id": "L2",
+   "who": "BRIGHT",
+   "text": "[warm, charming, smooth] Good evening. I'm Sterling Bright.",
+   "plain": "Good evening. I'm Sterling Bright.",
+   "sub": "Good evening.\nI'm Sterling Bright."
+  },
+  {
+   "id": "L3",
+   "who": "VERA",
+   "text": "[scoffing, dismissive] Sterling Bright? Nobody even likes him.",
+   "plain": "Sterling Bright? Nobody even likes him.",
+   "sub": "Sterling Bright?\nNobody even likes him."
+  },
+  {
+   "id": "L4",
+   "who": "CLEO",
+   "text": "[deadpan, flat] My mom kisses the TV.",
+   "plain": "My mom kisses the TV.",
+   "sub": "My mom kisses the TV."
+  },
+  {
+   "id": "L5",
+   "who": "VERA",
+   "text": "[disgusted, then furious] Ew. Move over, Sterling!",
+   "plain": "Ew. Move over, Sterling!",
+   "sub": "Ew.\nMove over, Sterling!"
+  },
+  {
+   "id": "L6",
+   "who": "VERA",
+   "text": "[thrilled, then confused] I'm on TV! Why am I tiny?",
+   "plain": "I'm on TV! Why am I tiny?",
+   "sub": "I'm on TV!\nWhy am I tiny?"
+  },
+  {
+   "id": "L7",
+   "who": "CLEO",
+   "text": "[deadpan, flat] That's the box for lost dogs.",
+   "plain": "That's the box for lost dogs.",
+   "sub": "That's the box\nfor lost dogs."
+  },
+  {
+   "id": "L8",
+   "who": "VERA",
+   "text": "[shrill, furious] I'm not a lost dog! More power!",
+   "plain": "I'm not a lost dog! More power!",
+   "sub": "I'm not a lost dog!\nMore power!"
+  },
+  {
+   "id": "L9",
+   "who": "VERA",
+   "text": "[triumphant, cackling] Ha! Big Vera! Tiny Sterling!",
+   "plain": "Ha! Big Vera! Tiny Sterling!",
+   "sub": "Ha! Big Vera!\nTiny Sterling!"
+  },
+  {
+   "id": "L10",
+   "who": "BRIGHT",
+   "text": "[warm, charming, soft] Love you, Vera.",
+   "plain": "Love you, Vera.",
+   "sub": "Love you, Vera."
+  },
+  {
+   "id": "L11",
+   "who": "VERA",
+   "text": "[jealous, outraged wail] Why are they hearting HIM?!",
+   "plain": "Why are they hearting HIM?!",
+   "sub": "Why are they\nhearting HIM?!"
+  },
+  {
+   "id": "L12",
+   "who": "CLEO",
+   "text": "[deadpan, flat] He winked.",
+   "plain": "He winked.",
+   "sub": "He winked."
+  },
+  {
+   "id": "L13",
+   "who": "VERA",
+   "text": "[determined, confident] Fine. I can wink too.",
+   "plain": "Fine. I can wink too.",
+   "sub": "Fine.\nI can wink too."
+  },
+  {
+   "id": "L14",
+   "who": "CLEO",
+   "text": "[deadpan, flat] That's a sneeze.",
+   "plain": "That's a sneeze.",
+   "sub": "That's a sneeze."
+  }
+ ]
+}

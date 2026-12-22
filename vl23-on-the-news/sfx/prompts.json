@@ -1,0 +1,67 @@
+{
+ "blip": [
+  0.5,
+  "a short friendly electronic computer blip",
+  "copied from vl22-mind-swap"
+ ],
+ "clank": [
+  0.6,
+  "a small tin toy robot stopping: a light metallic clank",
+  "copied from vl22-mind-swap"
+ ],
+ "cloth": [
+  3.0,
+  "four separate quick rustles of a stiff cotton lab coat sleeve as arms are thrown up, close, dry, pauses between, no voice",
+  "copied from vl22-mind-swap"
+ ],
+ "fizz": [
+  3.0,
+  "a tiny comet fizzing and spinning inside a glass jar: soft crackling sparkler hiss with a faint hum, loopable",
+  "copied from vl22-mind-swap"
+ ],
+ "flop": [
+  0.8,
+  "a person flopping face down onto a wooden shop counter: one soft heavy body thump with a small rattle of things on the counter, close, no voice",
+  "copied from vl22-mind-swap"
+ ],
+ "puff": [
+  1.2,
+  "a small cartoon smoke puff, a soft poof with a little sputter",
+  "copied from vl22-mind-swap"
+ ],
+ "servo": [
+  0.8,
+  "a mechanical arm gauntlet powering on: a short servo whir and two clicks",
+  "copied from vl22-mind-swap"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "copied from vl22-mind-swap"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "copied from vl22-mind-swap"
+ ],
+ "zap": [
+  2.0,
+  "a huge cartoon sci-fi ray blast: a deep electric boom with a sparkly magical shimmer, short tail",
+  "copied from vl22-mind-swap"
+ ],
+ "boing": [
+  0.6,
+  "a tiny cartoon jelly creature hopping: a soft wobbly boing, short",
+  "copied from vl22-mind-swap"
+ ],
+ "street_day": [
+  22.0,
+  "a quiet city street in the daytime: distant traffic, a car passing now and then, light wind, faraway footsteps, no voices, no music",
+  "copied from vl20-death-satellite"
+ ],
+ "tv_on": [
+  1.2,
+  "an old CRT television switched on: a heavy click, a degauss thump and a faint rising high-pitched whine, close, indoors, no music",
+  "copied from vm16-security-footage"
+ ]
+}

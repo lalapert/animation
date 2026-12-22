@@ -277,7 +277,7 @@ function endCard(g, t, show) {
   });
   K2.busy--;
   tText(g, 'NEW EPISODE EVERY DAY', 540, y0 + 232, 52, '#fbf7ff', '"Bungee"', 'center', 400);
-  tText(g, 'TOMORROW: ' + (vl ? 'VOID MART' : 'VOLT LABS'), 540, y0 + 302, 36, acc, '"Bungee"', 'center', 400);
+  tText(g, TL.NEXTLINE || ('TOMORROW: ' + (vl ? 'VOID MART' : 'VOLT LABS')), 540, y0 + 302, 36, acc, '"Bungee"', 'center', 400);
   // Owner 11/16 (comments): the episode's two-choice question under the card, e.g. TL.ASK = 'TEAM PIP OR TEAM MAGS?'.
   // Same words as the caption's first line and the first comment; it shrinks to fit 740 px.
   if (TL.ASK) {
