@@ -1,0 +1,77 @@
+{
+ "store_tone": [
+  8.0,
+  "quiet late-night convenience store ambience, fluorescent light hum and a soft refrigerator compressor drone, no people, no music",
+  "reused from vm23-returns"
+ ],
+ "whoosh": [
+  0.6,
+  "a quick soft cartoon whoosh swish",
+  "reused from vm23-returns"
+ ],
+ "sparkle": [
+  0.6,
+  "a tiny cartoon sparkle twinkle",
+  "reused from vm23-returns"
+ ],
+ "page": [
+  0.5,
+  "a single sheet of stiff paper picked up and held out: one crisp paper rustle, close, quiet room, no music",
+  "reused from vm23-returns"
+ ],
+ "catch": [
+  0.8,
+  "small hands softly catching a dry leaf, tiny papery crinkle",
+  "reused from vm23-returns"
+ ],
+ "mags_servo": [
+  1.0,
+  "a small ceiling-mounted robot camera turning on its mount: one short soft electric servo motor whir, close, quiet shop, no music",
+  "reused from vm23-returns"
+ ],
+ "sip": [
+  1.2,
+  "one long loud slurp of hot coffee from a mug, close",
+  "reused from vm23-returns"
+ ],
+ "holo": [
+  0.8,
+  "a futuristic hologram display popping up, a bright digital shimmer",
+  "reused from vm23-returns"
+ ],
+ "thud": [
+  0.8,
+  "an empty cardboard box dropped hard onto a wooden shop counter: one hollow cardboard thud, close, no music",
+  "reused from vm23-returns"
+ ],
+ "shutter": [
+  1.0,
+  "an old camera flash firing: a bright pop and a mechanical shutter click",
+  "reused from vm06-employee-of-the-month"
+ ],
+ "snore": [
+  2.5,
+  "a young woman snoring softly while asleep standing up: two slow gentle snores, close, cute, no words, no music",
+  "reused from vm12-restock"
+ ],
+ "mop": [
+  4.0,
+  "a wet string mop pushed slowly back and forth across a hard shop floor, steady soft wet swishes, close, quiet, no music",
+  "reused from vm16-security-footage"
+ ],
+ "cloth_flutter": [
+  0.5,
+  "a single sock flicked through the air: a soft quick fabric flutter, close, quiet room, no music",
+  "reused from vm08-lost-and-found"
+ ],
+ "drip": [
+  1.5,
+  "slow drips of slushie dripping onto a counter, a few drops",
+  "reused from vm05-dennis"
+ ],
+ "pop": [
+  0.8,
+  "a cartoon slime creature springing back up into shape: a bouncy squelch boing",
+  "reused from vm05-dennis"
+ ]
+}

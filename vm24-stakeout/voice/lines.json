@@ -1,0 +1,136 @@
+{
+ "model_id": "eleven_v4",
+ "cast": {
+  "PIP": {
+   "voice_id": "BiP91t4ozM9IZajOdSu2",
+   "name": "Win2",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "speed": 1.05
+   }
+  },
+  "RAE": {
+   "voice_id": "oy557F0mOsPZZqdz8oK6",
+   "name": "Kar2",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "speed": 0.9
+   },
+   "pitch": -1.5
+  },
+  "MAGS": {
+   "voice_id": "WkUURyKtbzB9IM50qGdP",
+   "name": "VM MAGS",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "who": "PIP",
+   "text": "[excited, hushed] Tonight we catch whoever cleans our store every night!",
+   "plain": "Tonight we catch whoever cleans our store every night!",
+   "sub": "Tonight we catch whoever\ncleans our store every night!"
+  },
+  {
+   "id": "L2",
+   "who": "RAE",
+   "text": "[flatly, tired] Our shift ended an hour ago.",
+   "plain": "Our shift ended an hour ago.",
+   "sub": "Our shift ended an hour ago."
+  },
+  {
+   "id": "L3",
+   "who": "PIP",
+   "text": "[determined] The third clerk won't catch itself, Rae!",
+   "plain": "The third clerk won't catch itself, Rae!",
+   "sub": "The third clerk won't\ncatch itself, Rae!"
+  },
+  {
+   "id": "L4",
+   "who": "MAGS",
+   "text": "[bright, chirpy salesman] Stakeout coffee! Half price if you stay awake!",
+   "plain": "Stakeout coffee! Half price if you stay awake!",
+   "sub": "Stakeout coffee! Half price\nif you stay awake!"
+  },
+  {
+   "id": "L5",
+   "who": "PIP",
+   "text": "[confident, serious] I'm a detective. I won't even blink.",
+   "plain": "I'm a detective. I won't even blink.",
+   "sub": "I'm a detective.\nI won't even blink."
+  },
+  {
+   "id": "L6",
+   "who": "RAE",
+   "text": "[deadpan] Eleven seconds. Amateur.",
+   "plain": "Eleven seconds. Amateur.",
+   "sub": "Eleven seconds.\nAmateur."
+  },
+  {
+   "id": "L7",
+   "who": "PIP",
+   "text": "[gasps, panicked] I blinked!",
+   "plain": "I blinked!",
+   "sub": "I blinked!"
+  },
+  {
+   "id": "L8",
+   "who": "RAE",
+   "text": "[quietly, deadpan] Pip, look at the floor.",
+   "plain": "Pip, look at the floor.",
+   "sub": "Pip, look at the floor."
+  },
+  {
+   "id": "L9",
+   "who": "PIP",
+   "text": "[awed, delighted] It's so shiny!",
+   "plain": "It's so shiny!",
+   "sub": "It's so shiny!"
+  },
+  {
+   "id": "L10",
+   "who": "PIP",
+   "text": "[delighted] I can see my face!",
+   "plain": "I can see my face!",
+   "sub": "I can see my face!"
+  },
+  {
+   "id": "L11",
+   "who": "RAE",
+   "text": "[flatly] You're drooling on it.",
+   "plain": "You're drooling on it.",
+   "sub": "You're drooling on it."
+  },
+  {
+   "id": "L12",
+   "who": "PIP",
+   "text": "[excited, gasping] Wait! The camera took a picture!",
+   "plain": "Wait! The camera took a picture!",
+   "sub": "Wait! The camera\ntook a picture!"
+  },
+  {
+   "id": "L13",
+   "who": "PIP",
+   "text": "[deflated, small voice] It's us.",
+   "plain": "It's us.",
+   "sub": "It's us."
+  },
+  {
+   "id": "L14",
+   "who": "RAE",
+   "text": "[deadpan, a little pleased] I look rested.",
+   "plain": "I look rested.",
+   "sub": "I look rested."
+  }
+ ]
+}

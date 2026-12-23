@@ -1,0 +1,101 @@
+{
+ "room": {
+  "src": "store_tone",
+  "db": -55,
+  "buzz_db": -70,
+  "seed": 9
+ },
+ "store_room": {
+  "rt": 0.5,
+  "mix": 0.22,
+  "bright": 8000
+ },
+ "music_db": -11,
+ "duck_db": -10,
+ "duck_pre": 0.15,
+ "duck_post": 0.3,
+ "foley_duck_db": -2,
+ "bed_duck_db": -6,
+ "plr_db": 11.0,
+ "foley": {
+  "page": {
+   "fx": "page",
+   "g": -29,
+   "align": true
+  },
+  "whoosh": {
+   "fx": "whoosh",
+   "g": -29,
+   "align": true
+  },
+  "sparkle": {
+   "fx": "sparkle",
+   "g": -32,
+   "align": true
+  },
+  "mags_servo": {
+   "fx": "mags_servo",
+   "g": -30,
+   "align": true,
+   "fout": 0.15
+  },
+  "sip": {
+   "fx": "sip",
+   "g": -27,
+   "align": true,
+   "dur": 0.75,
+   "tail": 0.15
+  },
+  "catch": {
+   "fx": "catch",
+   "g": -28,
+   "align": true
+  },
+  "holo": {
+   "fx": "holo",
+   "g": -31,
+   "align": true
+  },
+  "thud": {
+   "fx": "thud",
+   "g": -27,
+   "align": true
+  },
+  "shutter": {
+   "fx": "shutter",
+   "g": -27,
+   "align": true
+  },
+  "snore": {
+   "fx": "snore",
+   "g": -27,
+   "align": false,
+   "dur": 1.5,
+   "fout": 0.2
+  },
+  "mop": {
+   "fx": "mop",
+   "g": -28,
+   "align": false,
+   "dur": 2.9,
+   "fout": 0.4
+  },
+  "cloth_flutter": {
+   "fx": "cloth_flutter",
+   "g": -28,
+   "align": true
+  },
+  "drip": {
+   "fx": "drip",
+   "g": -28,
+   "align": true,
+   "dur": 0.6,
+   "fout": 0.2
+  },
+  "pop": {
+   "fx": "pop",
+   "g": -30,
+   "align": true
+  }
+ }
+}

@@ -1311,5 +1311,29 @@
   ],
   "drawn": true,
   "length_test": "current"
+ },
+ {
+  "folder": "vm24-stakeout",
+  "t": 0.5,
+  "series": "vm",
+  "ep": 24,
+  "lines": [
+   "WHO TOOK",
+   "THIS?!"
+  ],
+  "hl": [
+   "THIS"
+  ],
+  "focus": [
+   540,
+   960
+  ],
+  "zoom": 1.2,
+  "place": [
+   540,
+   1160
+  ],
+  "drawn": true,
+  "length_test": "current"
  }
 ]
