@@ -42,7 +42,7 @@ Hypothesis: 0초부터 가장 큰 덩어리(카메라를 든 Pip의 몸)가 튀�
   | 공식 | 제목 |
   |---|---|
   | 26 | We tried to catch whoever cleans our store |
-  | 15 The Flop Record | **He Lasted 11 Seconds on a Stakeout** (채택) |
+  | 15 The Flop Record | **She Lasted 11 Seconds on a Stakeout** (채택) |
   | 2 Negative Command | Never fall asleep on a stakeout |
   | 2 Negative Command | Never do a stakeout with a sleepy coworker |
 

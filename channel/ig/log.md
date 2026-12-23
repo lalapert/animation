@@ -50,4 +50,4 @@
 | 12/20 10:00 | vl22-mind-swap | 2 Negative Command | Never swap brains with your deadpan assistant for 20 seconds | Swap brains with your coworker for a day, or stay put? Tell me. | no |
 | 12/21 10:00 | vm23-returns | 2 Negative Command | Never return a Tuesday you bought yesterday | Worse day of the week: Monday or Tuesday? Tell me. | no |
 | 12/23 10:00 | vl23-on-the-news | 17 Head To Head | She Hacked the News to Beat Sterling Bright | Vera or Sterling Bright: who wins the news? Tell me. | no |
-| 12/24 10:00 | vm24-stakeout | 15 The Flop Record | He Lasted 11 Seconds on a Stakeout | Overnight stakeout: stay awake or nap? Tell me. | no |
+| 12/24 10:00 | vm24-stakeout | 15 The Flop Record | She Lasted 11 Seconds on a Stakeout | Overnight stakeout: stay awake or nap? Tell me. | no |
